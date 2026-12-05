@@ -1,19 +1,21 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## world
 dropdown-difficulty =
-    .label = Difficulty
-    .description = The difficulty of the mission
+    .label = 难度
+    .description = 任务难度
 
 options-difficulty =
-    .easy = Easy
-    .normal = Normal
-    .hard = Hard
+    .easy = 简单
+    .normal = 普通
+    .hard = 困难
 
 ## player
 bot-campaign-ai =
-    .name = Campaign Player AI
+    .name = 战役玩家 AI
 
 ## campaign-tooltips.yaml
-neutral-prefix = Neutral
+neutral-prefix = 中立
 
 ## harkonnen-05, ordos-04
-actor-outpost-modified-name = Modified Outpost
+actor-outpost-modified-name = 改装前哨站

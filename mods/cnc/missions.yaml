@@ -1,4 +1,4 @@
-GDI Campaign:
+GDI 战役:
 	gdi01
 	gdi02
 	gdi03
@@ -14,7 +14,7 @@ GDI Campaign:
 	gdi08b
 	gdi09
 
-Nod Campaign:
+Nod 战役:
 	nod01
 	nod02a
 	nod02b
@@ -35,13 +35,13 @@ Nod Campaign:
 	nod10a
 	nod10b
 
-Covert Operations:
+隐秘行动:
 	twist-of-fate
 	eviction-notice
 	the-tiberium-strain
 
-Funpark Campaign:
+游乐场战役:
 	funpark01
 
-Bonus Missions:
+奖励任务:
 	cnc64gdi01

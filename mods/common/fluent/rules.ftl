@@ -1,61 +1,63 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## Shroud
 checkbox-fog-of-war =
-    .label = Fog of War
-    .description = Line of sight is required to view enemy forces
+    .label = 战争迷雾
+    .description = 需要视野才能看到敌军
 
 checkbox-explored-map =
-    .label = Explored Map
-    .description = Initial map shroud is revealed
+    .label = 地图全开
+    .description = 初始战争迷雾已被揭开
 
 ## DeveloperMode
 checkbox-debug-menu =
-    .label = Cheats
-    .description = Enables cheats and developer commands
+    .label = 作弊
+    .description = 启用作弊与开发者命令
 
 ## CrateSpawner
 checkbox-crates =
-    .label = Crates
-    .description = Collect crates with units to receive random bonuses or penalties
+    .label = 补给箱
+    .description = 用单位拾取补给箱可获得随机增益或惩罚
 
 ## MapBuildRadius
 checkbox-ally-build-radius =
-    .label = Build Off Allies
-    .description = Allows allies to place structures within your build area
+    .label = 可在盟友处建造
+    .description = 允许盟友在你的建造范围内放置建筑
 
 checkbox-build-radius =
-    .label = Limit Build Area
-    .description = Limits structure placement to areas around Construction Yards
+    .label = 限制建造范围
+    .description = 建筑只能放置在建造厂周围的区域
 
 ## MapOptions
 checkbox-short-game =
-    .label = Short Game
-    .description = Players are defeated when their bases are destroyed
+    .label = 速决战
+    .description = 基地被摧毁即判定玩家失败
 
 dropdown-tech-level =
-    .label = Tech Level
-    .description = The units and abilities available to players
+    .label = 科技等级
+    .description = 玩家可使用的单位与能力
 
 ## MapOptions
 dropdown-game-speed =
-    .label = Game Speed
-    .description = Controls the rate at which time passes
+    .label = 游戏速度
+    .description = 控制游戏内时间的流逝速度
 
 ## MapStartingLocations
 checkbox-separate-team-spawns =
-    .label = Separate Team Spawns
-    .description = Players without assigned spawn points start as far as possible from enemy players
+    .label = 队伍出生点分离
+    .description = 未指定出生点的玩家会尽可能远离敌方玩家
 
 ## SpawnStartingUnits
 dropdown-starting-units =
-    .label = Starting Units
-    .description = The units players start with at the beginning of the game
+    .label = 初始单位
+    .description = 玩家在游戏开始时拥有的单位
 
 ## TimeLimitManager
 dropdown-time-limit =
-    .label = Time Limit
-    .description = The player or team with the highest score at the end of this time wins
+    .label = 时限
+    .description = 时间结束时得分最高的玩家或队伍获胜
 
 ## Tooltip
 label-tooltip-prefix =
-    .ally = Ally
-    .enemy = Enemy
+    .ally = 友军
+    .enemy = 敌军

@@ -1,7 +1,9 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    Harvest Spice from the Imperial Basin. Construct a Spice Refinery and defend it against the Harkonnen troops scattered throughout the basin. You have been assigned only limited offensive forces - use them wisely.
-    
-    You will have to learn the subtleties of mining as you go. Remember to build Silos to store Spice; without storage, you cannot gather more. Any building without adequate concrete foundation will need immediate repair and be vulnerable to erosive damage from the harsh environment. Your greatest adversary may be the elements.
-    
-    Good luck.
+    在帝国盆地开采香料。建造一座香料精炼厂，并抵御散布在盆地各处的哈克南部队。你只被配属了有限的进攻兵力——要善加使用。
+
+    开采的门道你只能在实践中摸索。记住建造香料仓来存放香料；没有仓储就无法继续采集。任何未铺好混凝土地基的建筑都需要立即维修，而且容易受到严酷环境的侵蚀。你最大的敌人也许是这片天地。
+
+    祝你好运。

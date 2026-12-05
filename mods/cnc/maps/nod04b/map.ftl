@@ -1,5 +1,7 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    A small village friendly to our cause has been increasingly harassed by GDI, and the Brotherhood wishes you to assist them in their efforts.
-    
-    Seek out the enemy village and destroy it. The event will be disguised as a GDI attack.
+    一座支持我们事业的小村庄不断遭到 GDI 骚扰，兄弟会希望你协助他们。
+
+    找到敌方村庄并摧毁它。此事将被伪装成 GDI 的袭击。

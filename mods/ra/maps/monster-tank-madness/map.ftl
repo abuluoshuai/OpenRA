@@ -1,11 +1,13 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    Dr. Demitri, creator of a Soviet Super Tank, wants to defect.
-    
-    We planned to extract him while the Soviets were testing their new weapon, but something has gone wrong.
-    
-    The Super Tanks are out of control, and Demitri is missing -- likely hiding in the village to the far south.
-    
-    Find our outpost and start repairs on it, then find and evacuate Demitri.
-    
-    As for the tanks, we can reprogram them. Send a spy into the Soviet radar dome in the NE, turning the tanks on their creators.
+    苏联超级坦克的创造者德米特里博士希望叛逃。
+
+    我们本打算趁苏联测试新武器时把他撤出，但出了岔子。
+
+    超级坦克失控了，德米特里也不见了——很可能躲藏在最南面的村庄里。
+
+    找到我们的前哨站并开始维修，然后找到并撤出德米特里。
+
+    至于那些坦克，我们可以给它们重新编程。派一名间谍潜入东北方向的苏联雷达站，让坦克反噬它们的创造者。

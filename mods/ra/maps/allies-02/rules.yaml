@@ -26,7 +26,7 @@ World:
 		Default: normal
 	TimeLimitManager:
 		CountdownLabel: MISSION_TEXT
-		CountdownText: The convoy will arrive in {0}
+		CountdownText: 车队将在 {0} 后抵达
 		Notification: {0} minute{1} remaining
 		SkipTimerExpiredNotification: True
 

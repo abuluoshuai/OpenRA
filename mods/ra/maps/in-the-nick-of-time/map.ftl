@@ -1,7 +1,9 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    The situation is critical! The Soviets have taken over a small research base in the north. During the conflict, a chronosphere was badly damaged. We fear it could explode.
-    
-    Inside the base is a group of scientists that were captured during the takeover. They must be rescued before the chronosphere explodes. Fight your way back into the base and retrieve them.
-    
-    Be careful -- there is only one way in and out of the base, a lone bridge. It must be protected to ensure evacuation.
+    局势危急！苏联已占领北方一座小型研究基地。冲突中，一台超时空传送仪严重受损。我们担心它会爆炸。
+
+    基地里有一批在占领时被俘的科学家。必须在超时空传送仪爆炸之前把他们救出来。杀回基地，把他们带出来。
+
+    小心——进出基地只有一条路，一座孤桥。为确保撤离，必须守住它。

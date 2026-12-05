@@ -1,4 +1,4 @@
-ra-origin: C&C The Ultimate Collection (Origin version, English)
+ra-origin: C&C 终极合集（Origin 版，英文）
 	Type: RegistryDirectory
 	RegistryPrefixes: HKEY_LOCAL_MACHINE\Software\, HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\
 	RegistryKey: EA Games\Command and Conquer Red Alert
@@ -212,7 +212,7 @@ ra-origin: C&C The Ultimate Collection (Origin version, English)
 					^SupportDir|Content/ra/v2/movies/cronfail.vqa: cronfail.vqa
 				Delete: ^SupportDir|Content/ra/v2/movies2.mix
 
-cnc-origin: Command & Conquer (Origin version, English)
+cnc-origin: 命令与征服（Origin 版，英文）
 	Type: RegistryDirectory
 	RegistryPrefixes: HKEY_LOCAL_MACHINE\Software\, HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\
 	RegistryKey: EA Games\CNC and The Covert Operations
@@ -227,7 +227,7 @@ cnc-origin: Command & Conquer (Origin version, English)
 				Copy: .
 					^SupportDir|Content/ra/v2/cnc/desert.mix: DESERT.MIX
 
-cncr-origin: C&C Remastered Collection (Origin version, English)
+cncr-origin: C&C 重制合集（Origin 版，英文）
 	Type: RegistryDirectory
 	RegistryPrefixes: HKEY_LOCAL_MACHINE\Software\, HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\
 	RegistryKey: Petroglyph\CnCRemastered

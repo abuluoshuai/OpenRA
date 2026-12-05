@@ -1,7 +1,9 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    Priority one is to establish a base and get your spy into one of the Soviet Tech Centers across the gulf.
-    Data on the Iron Curtain is in there and we need it.
-    
-    Once you get the data, complete your mission...
-    Wipe out everything.
+    第一优先是建立基地，并让间谍潜入海湾对岸的苏联科技中心之一。
+    铁幕装置的数据就在那里，我们需要它。
+
+    拿到数据后，完成你的任务……
+    把一切清干净。

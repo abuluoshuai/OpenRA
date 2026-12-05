@@ -1,4 +1,4 @@
-ra-steam: C&C The Ultimate Collection (Steam version, English)
+ra-steam: C&C 终极合集（Steam 版，英文）
 	Type: Steam
 		AppId: 2229840
 	IDFiles:
@@ -219,7 +219,7 @@ ra-steam: C&C The Ultimate Collection (Steam version, English)
 					^SupportDir|Content/ra/v2/movies/cronfail.vqa: cronfail.vqa
 				Delete: ^SupportDir|Content/ra/v2/movies2.mix
 
-cnc-steam: Command & Conquer (Steam version, English)
+cnc-steam: 命令与征服（Steam 版，英文）
 	Type: Steam
 		AppId: 2229830
 	IDFiles:
@@ -232,7 +232,7 @@ cnc-steam: Command & Conquer (Steam version, English)
 				Copy: .
 					^SupportDir|Content/ra/v2/cnc/desert.mix: DESERT.MIX
 
-cncr-steam: C&C Remastered Collection (Steam version, English)
+cncr-steam: C&C 重制合集（Steam 版，英文）
 	Type: Steam
 		AppId: 1213210
 	IDFiles:

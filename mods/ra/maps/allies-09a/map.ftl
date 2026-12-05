@@ -1,5 +1,7 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His knowledge of Stalin's atomic strategies is invaluable to us. We will extract him from the Riga compound where he is stationed.
-    
-    Use a spy to infiltrate the Soviet command center and contact Kosygin. Once he is out of the building, guide him back to your base any way you can.
+    斯大林麾下顶尖的核战略家之一弗拉基米尔·柯西金希望叛逃。他对斯大林核战略的了解对我们极有价值。我们将把他从驻守的里加营区中撤出。
+
+    用间谍渗透苏联指挥中心并联系柯西金。他一出大楼，就想办法把他带回你的基地。

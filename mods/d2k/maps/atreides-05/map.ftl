@@ -1,11 +1,13 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    According to our spies, the Fremen are being held at the far Northwest corner of Sietch Tabr. Push your way through the Harkonnen ranks to rescue the hostages.
-    
-    Scout the terrain before you launch the main assault. Our Engineers must reach the Barracks and capture it intact. The rest of the base can be razed to the ground.
-    
-    Additionally, rumors suggest an illegal Smuggling operation in the area. A large shipment of contraband is expected at the Smuggler's Starport. Capture the Starport before the contraband arrives, to seize it for the Atreides war effort.
-    
-    Be warned, the Smugglers have Mercenary allies who may come to their aid.
-    
-    Good luck.
+    据我们的间谍消息，弗雷曼人被关押在塔布尔穴地的最西北角。杀穿哈克南的阵线，解救人质。
+
+    在发动主攻之前先侦察地形。我们的工程师必须抵达兵营并将其完整占领。基地其余部分可以夷为平地。
+
+    此外，有传言称该区域存在非法走私活动。一批大宗走私货物即将运抵走私者的星港。在货物抵达之前占领星港，为阿特雷德斯的战争事业夺取它。
+
+    警告：走私者有雇佣兵盟友，他们可能会来增援。
+
+    祝你好运。

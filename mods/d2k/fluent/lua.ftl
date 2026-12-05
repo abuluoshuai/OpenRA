@@ -1,179 +1,181 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## campaign.lua
-objective-failed = Objective Failed
-objective-completed = Objective Completed
+objective-failed = 任务目标失败
+objective-completed = 任务目标完成
 
-primary = Primary
-secondary = Secondary
+primary = 主要目标
+secondary = 次要目标
 
-new-primary-objective = New Primary Objective
-new-secondary-objective = New Secondary Objective
+new-primary-objective = 新的主要目标
+new-secondary-objective = 新的次要目标
 
-mentat = Mentat
+mentat = 门塔特
 
 ## atreides-01ab, atreides03ab, harkonnen-01a, ordos-05
-harvested-resources = Harvested resources: { $harvested }/{ $goal }
-harvest-spice = Harvest { $spice } Solaris worth of Spice.
-not-enough-silos = We don't have enough silo space to store the required amount of Spice!
+harvested-resources = 已采集资源：{ $harvested }/{ $goal }
+harvest-spice = 采集价值 { $spice } 索拉里斯的香料。
+not-enough-silos = 我们没有足够的仓储空间来存放所需数量的香料！
 
 ## atreides-01ab, harkonnen-01ab, ordos01ab
-build-concrete = Build a concrete foundation before placing structures.
-build-wind-trap = Build a Wind Trap to generate power.
-build-refinery = Build a Refinery to collect Spice.
-build-silo = Build a Silo to store additional Spice.
+build-concrete = 放置建筑前先铺设混凝土板。
+build-wind-trap = 建造风阱以产生电力。
+build-refinery = 建造精炼厂以收集香料。
+build-silo = 建造香料仓以储存更多香料。
 
 ## atreides-01ab, ordos01a, ordos-03ab
-eliminate-harkonnen-units-reinforcements = Eliminate all Harkonnen units and reinforcements in the area.
+eliminate-harkonnen-units-reinforcements = 消灭该区域内的所有哈克南部队与增援。
 
 ## atreides-02a, atreides-04, atreides-05, ordos-02ab, ordos-03ab, ordos-04, ordos-06a
-harkonnen-annihilated = The Harkonnen have been annihilated!
+harkonnen-annihilated = 哈克南已被彻底消灭！
 
 ## atreides-02a, ordos02ab
-destroy-harkonnen-forces = Destroy all Harkonnen forces.
+destroy-harkonnen-forces = 摧毁所有哈克南部队。
 
 ## atreides-02b, atreides-03b, harkonnen-05, harkonnen-06ab, harkonnen-08
-ordos-annihilated = The Ordos have been annihilated!
+ordos-annihilated = 奥多斯已被彻底消灭！
 
 ## atreides-02b, atreides-03b, harkonnen-03ab, ordos-03a
-upgrade-barracks-light-factory = Upgrade the Barracks and Light Factory to enable advanced unit production.
+upgrade-barracks-light-factory = 升级兵营与轻型工厂，以解锁高级单位的生产。
 
 ## atreides-02b
-eliminate-ordos-units-reinforcements = Eliminate all Ordos forces and reinforcements in the area.
+eliminate-ordos-units-reinforcements = 消灭该区域内的所有奥多斯部队与增援。
 
 ## atreides-04, ordos-04, ordos-06a
-destroy-harkonnen = Destroy the Harkonnen.
+destroy-harkonnen = 摧毁哈克南。
 
 ## atreides-04
-fremen-leader = Fremen Leader
-sietch-integrity = Sietch structural integrity: { $integrity }%
-protect-fremen-sietch = Protect the Fremen Sietch.
-keep-sietch-intact = Keep the Sietch { $integrity }% intact!
-fremen-sietch-southeast = Fremen Sietch detected to the southeast.
-harkonnen-units-approaching = Harkonnen units approaching!
-sietch-destroyed = Sietch destroyed!
-fremen-sietch-under-attack = The Fremen Sietch is under attack!
+fremen-leader = 弗雷曼首领
+sietch-integrity = 穴地结构完整度：{ $integrity }%
+protect-fremen-sietch = 保护弗雷曼穴地。
+keep-sietch-intact = 保持穴地 { $integrity }% 完好！
+fremen-sietch-southeast = 在东南方向发现弗雷曼穴地。
+harkonnen-units-approaching = 哈克南部队正在逼近！
+sietch-destroyed = 穴地已被摧毁！
+fremen-sietch-under-attack = 弗雷曼穴地正遭受攻击！
 
 ## atreides-05, atreides-06ab harkonnen-06ab, harkonnen09ab
-smugglers-annihilated = The Smugglers have been annihilated!
+smugglers-annihilated = 走私者已被彻底消灭！
 
 ## atreides-05
-incoming-mercenary-force = Hostile mercenary force incoming.
-contraband-has-arrived = The contraband has arrived!
-contraband-confiscated = Contraband has arrived and been confiscated.
-contraband-not-confiscated = The Smuggler contraband has arrived, but confiscation is impossible due to the heavy defenses of the Starport.
-contraband-arrives-in = The contraband arriving in { $time }
-capture-barracks-sietch-tabr = Capture the Barracks at Sietch Tabr.
-annihilate-harkonnen-units-reinforcements = Annihilate all Harkonnen reinforcements.
-capture-smuggler-starport-confiscate-contraband = Capture the Smuggler Starport and
-    confiscate the contraband.
-contraband-approaching-starport-north-in = The contraband is approaching the Starport to the north in { $time }
-starport-destroyed-no-contraband = Starport destroyed! Contraband cannot land.
-do-not-destroy-starport = Do not destroy the Starport!
-defend-captured-starport = Defend the captured Starport.
-do-not-destroy-barracks = Do not destroy the Barracks!
-hostages-released = Hostages released!
-stay-away-from-starport = Stay away from our Starport.
-smuggler-leader = Smuggler Leader.
-were-warned-will-pay = You were warned. Now you will pay.
-destroy-smugglers-mercenaries = Destroy the Smugglers and their mercenaries.
-starport-destroyed = Starport destroyed.
-capture-harkonnen-barracks-release-hostages = Capture the Harkonnen barracks to release the hostages.
-use-engineer-hint = Use engineers to reclaim destroyed vehicles.
+incoming-mercenary-force = 敌方雇佣兵部队正在逼近。
+contraband-has-arrived = 走私货物已运抵！
+contraband-confiscated = 走私货物已运抵并被没收。
+contraband-not-confiscated = 走私者的货物已运抵，但星港防御森严，无法没收。
+contraband-arrives-in = 走私货物将在 { $time } 后运抵
+capture-barracks-sietch-tabr = 占领塔布尔穴地的兵营。
+annihilate-harkonnen-units-reinforcements = 消灭所有哈克南增援部队。
+capture-smuggler-starport-confiscate-contraband = 占领走私者的星港并
+    没收走私货物。
+contraband-approaching-starport-north-in = 走私货物将在 { $time } 后抵达北面的星港
+starport-destroyed-no-contraband = 星港已被摧毁！走私货物无法着陆。
+do-not-destroy-starport = 不要摧毁星港！
+defend-captured-starport = 守住已占领的星港。
+do-not-destroy-barracks = 不要摧毁兵营！
+hostages-released = 人质已获释！
+stay-away-from-starport = 离我们的星港远一点。
+smuggler-leader = 走私者首领。
+were-warned-will-pay = 已经警告过你了。现在你要付出代价。
+destroy-smugglers-mercenaries = 摧毁走私者及其雇佣兵。
+starport-destroyed = 星港已被摧毁。
+capture-harkonnen-barracks-release-hostages = 占领哈克南兵营以解救人质。
+use-engineer-hint = 用工程师回收被摧毁的车辆。
 
 ## atreides-06ab
-destroy-smugglers = Destroy the Smugglers.
+destroy-smugglers = 消灭走私者。
 
 ## atreides-06a
-capture-or-destroy-ordos-starport = Capture or destroy the Ordos Starport.
-ordos-starport-destroyed = Ordos Starport destroyed.
+capture-or-destroy-ordos-starport = 占领或摧毁奥多斯星港。
+ordos-starport-destroyed = 奥多斯星港已被摧毁。
 
 ## atreides-06b
-destroy-mercenaries = Destroy Mercenaries.
-destroy-ordos-starport = Destroy Ordos Starport.
+destroy-mercenaries = 消灭雇佣兵。
+destroy-ordos-starport = 摧毁奥多斯星港。
 
 ## atreides-07
-its-a-trap = WARNING: Harkonnen not retreating.  It is a trap!
+its-a-trap = 警告：哈克南并未撤退，这是个陷阱！
 
 ## harkonnen-01ab, harkonnen-03ab
-eliminate-atreides-units-reinforcements = Eliminate all Atreides forces and reinforcements in the area.
+eliminate-atreides-units-reinforcements = 消灭该区域内的所有阿特雷德斯部队与增援。
 
 ## atreides-06b harkonnen-08
-mercenaries-annihilated = The Mercenaries have been annihilated!
+mercenaries-annihilated = 雇佣兵已被彻底消灭！
 
 ## harkonnen-02ab, harkonnen-03ab, harkonnen-04, harkonnen-07, harkonnen-08, harkonnen-09, ordos-05, ordos-06a
-atreides-annihilated = The Atreides have been annihilated!
+atreides-annihilated = 阿特雷德斯已被彻底消灭！
 
 ## harkonnen-02ab, harkonnen-03ab, harkonnen-04
-destroy-atreides-forces = Destroy all Atreides forces.
+destroy-atreides-forces = 摧毁所有阿特雷德斯部队。
 
 ## harkonnen-04, harkonnen-07, harkonnen-08, harkonnen-09ab, ordos-05, ordos-06a
-destroy-atreides = Destroy the Atreides.
+destroy-atreides = 摧毁阿特雷德斯。
 
 ## harkonnen-04
-fremen-annihilated = The Fremen have been annihilated!
-destroy-fremen = Destroy the Fremen.
-fremen-spotted-north-southwest = Fremen concentrations spotted to the north and southwest.
+fremen-annihilated = 弗雷曼已被彻底消灭！
+destroy-fremen = 摧毁弗雷曼。
+fremen-spotted-north-southwest = 在北部与西南方向发现弗雷曼部队集结。
 
 ## harkonnen-05
-imperial-ships-penetrating-defense-grid = Imperial ships are penetrating the defense grid!
-enemy-carryall-drop-detected = Enemy carryall drop detected!
-keep-modified-outpost-intact = Keep the modified Outpost intact.
-protect-outpost = Protect the Outpost from attack.
+imperial-ships-penetrating-defense-grid = 帝国舰队正在突破防御网！
+enemy-carryall-drop-detected = 侦测到敌方搬运机空投！
+keep-modified-outpost-intact = 保持改装前哨站完好。
+protect-outpost = 保护前哨站免受攻击。
 
 ## harkonnen-05, harkonnen-09ab
-destroy-imperial-forces = Destroy the Imperial forces.
+destroy-imperial-forces = 摧毁帝国部队。
 
 ## harkonnen-05, harkonnen-07, harkonnen-09ab
-emperor-annihilated = The Emperor has been annihilated!
+emperor-annihilated = 皇帝已被消灭！
 
 ## harkonnen-05, harkonnen-08, atreides06a
-destroy-ordos = Destroy the Ordos.
+destroy-ordos = 摧毁奥多斯。
 
 ## harkonnen-06ab
-ixian-transports-detected = Ixian transports detected.
-capture-destroy-ordos-starport = Capture or destroy the Ordos Starport.
-smuggler-warning-harkonnen = Mind your own business Harkonnen.
-smuggler-warning-ordos = Mind your own business Ordos.
+ixian-transports-detected = 侦测到伊克斯运输船。
+capture-destroy-ordos-starport = 占领或摧毁奥多斯星港。
+smuggler-warning-harkonnen = 管好你自己的事，哈克南。
+smuggler-warning-ordos = 管好你自己的事，奥多斯。
 
 ## harkonnen-06ab, harkonnen-09ab
-smugglers-now-hostile = The Smugglers are now hostile!
+smugglers-now-hostile = 走私者现在与我们为敌！
 
 ## harkonnen-07
-high-tech-factory-neutralized-imperial-reinforcements = High Tech Factory neutralized! Atreides cut off from Imperial reinforcements!
-capture-atreides-construction-yard-south = Capture the Atreides Construction Yard in the south.
-destroy-corrino = Destroy the Corrino.
-destroy-atreides-high-tech-factory-imperial-reinforcements = Destroy the Atreides High Tech Factory to cut them off from Imperial reinforcements.
+high-tech-factory-neutralized-imperial-reinforcements = 高科技工厂已被摧毁！阿特雷德斯与帝国增援的联系被切断！
+capture-atreides-construction-yard-south = 占领南面的阿特雷德斯建造厂。
+destroy-corrino = 摧毁科里诺。
+destroy-atreides-high-tech-factory-imperial-reinforcements = 摧毁阿特雷德斯的高科技工厂，切断其帝国增援。
 
 ## harkonnen-08
-atreides-hostile = The Atreides are now hostile!
-ally-mercenaries = Persuade the Mercenaries to fight alongside House Harkonnen.
-mercenary-leader-captured-allied = Leader Captured. The mercenaries have been persuaded to fight with House Harkonnen.
-cannot-stand-harkonnen-must-become-neutral = We cannot stand against the Harkonnen. We must become neutral.
-atreides-commander = Atreides Commander
+atreides-hostile = 阿特雷德斯现在与我们为敌！
+ally-mercenaries = 说服雇佣兵与哈克南家族并肩作战。
+mercenary-leader-captured-allied = 首领已被俘。雇佣兵已被说服与哈克南家族并肩作战。
+cannot-stand-harkonnen-must-become-neutral = 我们无法与哈克南抗衡。我们必须保持中立。
+atreides-commander = 阿特雷德斯指挥官
 
 ## harkonnen-09ab
-build-deploy-mcv = Build and deploy an MCV to establish a Construction Yard.
-husk-reclaimed-harkonnen = We reclaimed some Atreides wreckage from battle.
-engineers-hint = Our engineers maybe find then useful.
+build-deploy-mcv = 建造并展开移动建造车，以建立建造厂。
+husk-reclaimed-harkonnen = 我们从战场上回收了一些阿特雷德斯的残骸。
+engineers-hint = 我们的工程师也许会发现它们的用处。
 
 ## ordos-01ab, ordos-02ab, ordos-03ab, ordos-04, ordos-05
-outpost-not-captured-destroyed = Do not let the Outpost be captured or destroyed.
-capture-smuggler-outpost = Capture the Smuggler Outpost.
-do-not-destroy-outpost = Do not destroy the Outpost!
-warning-large-force-approaching = WARNING: Large enemy force approaching!
+outpost-not-captured-destroyed = 不要让前哨站被占领或被摧毁。
+capture-smuggler-outpost = 占领走私者的前哨站。
+do-not-destroy-outpost = 不要摧毁前哨站！
+warning-large-force-approaching = 警告：大批敌军正在逼近！
 
 ## ordos-05
-capture-atreides-starport-establish-base = Capture the Atreides Starport and establish a base.
+capture-atreides-starport-establish-base = 占领阿特雷德斯星港并建立基地。
 
 ## ordos-06a
-ixian-reinforcements-arrived = Ixian reinforcements have arrived!
-deliveries-arriving-massive-reinforcements = Deliveries are beginning to arrive; massive reinforcements expected!
-initial-reinforcements-arrive-in = Initial reinforcements will arrive in { $time }
-additional-reinforcements-arrive-in = Additional reinforcements will arrive in { $time }
-defend-starport = Defend the Starport.
-ixian-reinforcements-in = The first batch of Ixian reinforcements will arrive in { $time }
-enemy-reinforcements-arrived = Enemy reinforcements have arrived.
+ixian-reinforcements-arrived = 伊克斯增援已抵达！
+deliveries-arriving-massive-reinforcements = 补给开始运抵；预计会有大规模增援！
+initial-reinforcements-arrive-in = 首批增援将在 { $time } 后抵达
+additional-reinforcements-arrive-in = 后续增援将在 { $time } 后抵达
+defend-starport = 守住星港。
+ixian-reinforcements-in = 第一批伊克斯增援将在 { $time } 后抵达
+enemy-reinforcements-arrived = 敌方增援已抵达。
 
 ## ordos-07, ordos-08, ordos-09a, ordos-09b
-mercenary-leader = Mercenary Leader:
-mercenaries-loses = We're losing too many men!
-mercenaries-become-neutral = We've lost too many men. We must withdraw our support!
+mercenary-leader = 雇佣兵首领：
+mercenaries-loses = 我们伤亡太惨重了！
+mercenaries-become-neutral = 我们损失了太多人，必须撤出支援！

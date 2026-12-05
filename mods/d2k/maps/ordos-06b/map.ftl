@@ -1,5 +1,7 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
-briefing = 
-    The Starport must be protected. All other efforts are secondary. No House will be allowed to interfere with the arrival of our Ixian weaponry.
+briefing =
+    必须保护星港，其他一切都是次要的。绝不允许任何家族干扰伊克斯武器的运抵。
     
-    Once we possess this illegal technology, we will confuse and crush our opponents. Until then, survive.
+    一旦我们掌握这项非法技术，就能让对手陷入混乱并将其碾碎。在那之前，活下去。

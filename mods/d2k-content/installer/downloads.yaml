@@ -1,4 +1,4 @@
-quickinstall: Quick Install Package
+quickinstall: 快速安装包
 	Type: ZipFile
 	SHA1: 7bcaa55408a5e6995b43a0d02862c4e8574cf861
 	MirrorList: https://www.openra.net/packages/d2k-quickinstall-v3-mirrors.txt
@@ -266,7 +266,7 @@ quickinstall: Quick Install Package
 		^SupportDir|Content/d2k/v3/BLOXXMAS.R8: v3/BLOXXMAS.R8
 		^SupportDir|Content/d2k/v3/DATA.R16: v3/DATA.R16
 
-basefiles: Base Content
+basefiles: 基础内容
 	Type: ZipFile
 	SHA1: 399b9a6d5293298204d15ebe61145db155ed963c
 	MirrorList: https://www.openra.net/packages/d2k-base-v3-mirrors.txt
@@ -532,7 +532,7 @@ basefiles: Base Content
 		^SupportDir|Content/d2k/v3/PALETTE.BIN: v3/PALETTE.BIN
 		^SupportDir|Content/d2k/v3/SOUND.RS: v3/SOUND.RS
 
-patch106: Patch 1.06 Content
+patch106: 1.06 补丁内容
 	Type: ZipFile
 	SHA1: 86f3e468bdea6775d5744737ba5f375e5296e47c
 	MirrorList: https://www.openra.net/packages/d2k-patch106-v3-mirrors.txt

@@ -1,9 +1,11 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    Take out the Nod turrets along the shore so Gunboats can approach the Nod base.
-    
-    The Nod base must be destroyed.
-    
-    If Gunboats can get in, they should be able to destroy the base with ease.
-    
-    Keep an eye out for the new weapon rumored to be under development.
+    打掉沿岸的 Nod 炮塔，让炮艇能够靠近 Nod 基地。
+
+    Nod 基地必须被摧毁。
+
+    如果炮艇能开进去，它们应该能轻易摧毁该基地。
+
+    留意传闻中正在研发的新武器。

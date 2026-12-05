@@ -1,4 +1,4 @@
-tuc-origin: C&C The Ultimate Collection (Origin version, English)
+tuc-origin: C&C 终极合集（Origin 版，英文）
 	Type: RegistryDirectory
 	RegistryPrefixes: HKEY_LOCAL_MACHINE\Software\, HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\
 	RegistryKey: EA Games\CNC and The Covert Operations
@@ -170,7 +170,7 @@ tuc-origin: C&C The Ultimate Collection (Origin version, English)
 					^SupportDir|Content/cnc/movies/airstrk.vqa: airstrk.vqa
 
 
-cncr-origin: C&C Remastered Collection (Origin version, English)
+cncr-origin: C&C 重制合集（Origin 版，英文）
 	Type: RegistryDirectory
 	RegistryPrefixes: HKEY_LOCAL_MACHINE\Software\, HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\
 	RegistryKey: Petroglyph\CnCRemastered
@@ -208,7 +208,7 @@ cncr-origin: C&C Remastered Collection (Origin version, English)
 		# The Remastered Collection doesn't include trailer.vqa.
 		ContentPackage@movies-gdi:
 			Name: movies-gdi
-			TooltipText: The Remastered Collection doesn't include trailer.vqa.
+			TooltipText: 重制合集不包含 trailer.vqa。
 			Actions:
 				ExtractMix: Data/CNCDATA/TIBERIAN_DAWN/CD1/MOVIES.MIX
 					^SupportDir|Content/cnc/movies/visor.vqa: visor.vqa
@@ -279,7 +279,7 @@ cncr-origin: C&C Remastered Collection (Origin version, English)
 		# The Remastered Collection doesn't include trailer.vqa.
 		ContentPackage@movies-nod:
 			Name: movies-nod
-			TooltipText: The Remastered Collection doesn't include trailer.vqa.
+			TooltipText: 重制合集不包含 trailer.vqa。
 			Actions:
 				ExtractMix: Data/CNCDATA/TIBERIAN_DAWN/CD2/MOVIES.MIX
 					^SupportDir|Content/cnc/movies/visor.vqa: visor.vqa

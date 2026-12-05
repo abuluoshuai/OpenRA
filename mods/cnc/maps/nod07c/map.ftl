@@ -1,9 +1,11 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    GDI has left itself open to the deadliest weapon of all: information.
-    
-    Our spies have informed us that a GDI base in your area houses an advanced attack helicopter, the Orca.
-    
-    Steal this weapon, then fly to the nearby village and destroy it.
-    
-    The attack will be blamed on GDI.
+    GDI 把自己暴露在了最致命的武器之下：情报。
+
+    我们的间谍得知，你所在区域的一座 GDI 基地内驻有一架先进攻击直升机——奥卡。
+
+    偷走这件武器，然后飞往附近的村庄并摧毁它。
+
+    这次袭击将被归咎于 GDI。

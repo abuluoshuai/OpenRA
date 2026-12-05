@@ -1,7 +1,9 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    A radical faction of our forces has stolen a biological weapon, threatening to use it on Allied emplacements. Since the weapon is highly unstable, it could destroy us all if released. 
-    
-    The facility must be destroyed, but the weapon must be neutralized first. Destroy the island's defenses, then use Volkov to assist our scientist in reaching the bio-research center. If either are killed before the weapon is neutralized, the mission is a failure.
-    
-    Once the scientist completes his mission, destroy the base.
+    我们部队中的一支激进派系窃取了一件生物武器，威胁要用在盟军阵地上。该武器极不稳定，一旦释放可能毁掉我们所有人。
+
+    设施必须摧毁，但首先要让武器失效。摧毁岛上的防御，然后用沃尔科夫护送我们的科学家抵达生物研究中心。如果在武器失效之前这两者中任何一人被杀，任务即告失败。
+
+    科学家完成任务后，摧毁基地。

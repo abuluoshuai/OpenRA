@@ -1,10 +1,12 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 actor-powerproxy-spyplane =
-    .airstrikepower-name = Spy Plane (Single Use)
-    .airstrikepower-description = Reveals an area of the map and uncovers cloaked enemy units.
+    .airstrikepower-name = 侦察机（单次使用）
+    .airstrikepower-description = 揭示地图上的一块区域，并使隐形的敌方单位现形。
 
 ## rules.yaml
 briefing = 
-    A critical cargo held in this supply truck must reach the waystation atop the mountain. The way is blocked by Allied squads, but do not let that deter you -- the cargo must reach its destination.
-    
-    The onset of nightfall has brought sub-zero temperatures with it. The Allies are prepared for these conditions -- our units are not. The life expectancy of your troops in these extremes is limited. Infantry may last 12 minutes, while vehicles could last for up to 36 minutes. You have little time. Go.
+    这辆补给卡车里的一批关键货物必须送抵山顶的中转站。道路被盟军小队封锁，但别因此退缩——货物必须抵达目的地。
+
+    夜幕降临带来了零下的气温。盟军对这样的环境有准备——我们的部队没有。你的部队在这种极端条件下能撑的时间有限。步兵也许能坚持 12 分钟，车辆最多能撑 36 分钟。你时间不多。出发。

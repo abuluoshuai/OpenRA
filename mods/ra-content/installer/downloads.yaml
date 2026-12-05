@@ -1,4 +1,4 @@
-quickinstall: Quick Install Package
+quickinstall: 快速安装包
 	Type: ZipFile
 	SHA1: 44241f68e69db9511db82cf83c174737ccda300b
 	MirrorList: https://www.openra.net/packages/ra-quickinstall-mirrors.txt
@@ -43,7 +43,7 @@ quickinstall: Quick Install Package
 		^SupportDir|Content/ra/v2/expand/myes1.aud: expand/myes1.aud
 		^SupportDir|Content/ra/v2/cnc/desert.mix: cnc/desert.mix
 
-basefiles: Base Freeware Content
+basefiles: 基础免费发布内容
 	Type: ZipFile
 	SHA1: aa022b208a3b45b4a45c00fdae22ccf3c6de3e5c
 	MirrorList: https://www.openra.net/packages/ra-base-mirrors.txt
@@ -60,7 +60,7 @@ basefiles: Base Freeware Content
 		^SupportDir|Content/ra/v2/speech.mix: speech.mix
 		^SupportDir|Content/ra/v2/temperat.mix: temperat.mix
 
-aftermath: Aftermath Expansion Files
+aftermath: Aftermath 资料片文件
 	Type: ZipFile
 	SHA1: d511d4363b485e11c63eecf96d4365d42ec4ef5e
 	MirrorList: https://www.openra.net/packages/ra-aftermath-mirrors.txt
@@ -93,7 +93,7 @@ aftermath: Aftermath Expansion Files
 		^SupportDir|Content/ra/v2/expand/myeehaw1.aud: expand/myeehaw1.aud
 		^SupportDir|Content/ra/v2/expand/myes1.aud: expand/myes1.aud
 
-cncdesert: C&C Desert Tileset
+cncdesert: C&C 沙漠地形
 	Type: ZipFile
 	SHA1: 039849f16e39e4722e8c838a393c8a0d6529fd59
 	MirrorList: https://www.openra.net/packages/ra-cncdesert-mirrors.txt

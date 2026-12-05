@@ -1,7 +1,9 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    The Ordos continue to grow in strength, thanks to their acquisition of new weaponry. The Ordos know that the wrath of the Harkonnen will soon fall upon them, and have allied with the Atreides.
-    
-    This will not protect them from our Atomics. Eliminate any Atreides you encounter, but focus upon the Ordos as the main target. Smash their army, burn their structures and bring back the spoils to decorate the walls of the Palace! Capturing or destroying the Ordos Palace will show the Atreides the true might of House of Harkonnen and throw the Ordos alliance into disarray.
-    
-    Our scouts report a Mercenary leader inspecting a nearby Heavy Factory. If you can capture the Heavy Factory, the Mercenaries may be persuaded to join our cause. The mercenaries receive reinforcements via the Starport, so this must remain in their possession for them to be of any use.
+    凭借新获得的武器，奥多斯不断壮大。奥多斯知道哈克南的怒火即将降临，已与阿特雷德斯结盟。
+
+    这也保护不了他们免受我们核武器的打击。消灭你遇到的所有阿特雷德斯人，但把奥多斯作为主要目标。粉碎他们的军队、烧毁他们的建筑，把战利品带回来装点宫殿的墙壁！占领或摧毁奥多斯宫殿，就能让阿特雷德斯见识哈克南家族的真正实力，并使奥多斯的联盟陷入混乱。
+
+    我们的侦察兵报告，一名雇佣兵首领正在附近一座重型工厂视察。如果你能占领那座重型工厂，雇佣兵也许会被说服加入我们。雇佣兵通过星港获得增援，所以星港必须留在他们手中，他们才有用。

@@ -1,5 +1,7 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    GDI is developing a new, heavily armored tank. Our spies have located the GDI R&D base.
-    
-    Use your small strike force to breach the facility. Ensure the tanks in the base are destroyed, as well as the factory.
+    GDI 正在研发一种新型重装甲坦克。我们的间谍已找到 GDI 的研发基地。
+
+    用你的小规模突击队突破该设施。确保摧毁基地内的坦克以及工厂。

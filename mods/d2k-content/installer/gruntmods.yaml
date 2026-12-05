@@ -1,4 +1,4 @@
-gruntmods: Dune 2000: GruntMods Edition
+gruntmods: 沙丘 2000：GruntMods 版
 	Type: RegistryDirectory
 	RegistryPrefixes: HKEY_LOCAL_MACHINE\Software\, HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\
 	RegistryKey: Dune 2000: Gruntmods Edition

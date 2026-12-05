@@ -1,16 +1,20 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    LANDCOM 16 HQS.
-    TOP SECRET.
-    TO: FIELD COMMANDER A9
-    
-    INTELLIGENCE RECON SHOWS HEAVY
-    SOVIET MOVEMENT IN YOUR AREA.
-    NEARBY BRIDGES ARE KEY TO SOVIET
-    ADVANCEMENT. DESTROY ALL BRIDGES
-    ASAP. TANYA WILL ASSIST. KEEP HER
-    ALIVE AT ALL COSTS.
-    
-    CONFIRMATION CODE 1612.
-    
-    TRANSMISSION ENDS.
+    陆指 16 司令部。
+
+    绝密。
+
+    致：战地指挥官 A9
+
+    情报侦察显示你所在区域
+    有苏军大规模调动。
+    附近的桥梁是苏军推进的
+    关键。尽快摧毁所有桥梁。
+    谭雅将协助你。务必让
+    她存活。
+
+    确认代码 1612。
+
+    通讯结束。

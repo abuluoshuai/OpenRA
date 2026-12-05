@@ -1,5 +1,7 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    The Harkonnen hinder Spice production. A Harkonnen attack will disrupt efficient production. Inefficiency cannot be tolerated. They must be eliminated.
-    
-    New weapons are available - the Quads. Newer weapons are more powerful. Powerful weapons ensure victory.
+    哈克南在妨碍香料生产。哈克南的进攻会打乱高效的生产。低效不可容忍。他们必须被清除。
+
+    新武器已经可用——四轮导弹车。更新的武器更强大。强大的武器确保胜利。

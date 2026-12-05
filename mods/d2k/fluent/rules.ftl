@@ -1,913 +1,915 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## player.yaml
 options-tech-level =
-    .low = Low
-    .medium = Medium
-    .no-powers = No Superpowers
-    .unrestricted = Unrestricted
+    .low = 低
+    .medium = 中
+    .no-powers = 无超级武器
+    .unrestricted = 不限制
 
 checkbox-automatic-concrete =
-    .label = Automatic Concrete
-    .description = Concrete foundations are automatically laid under buildings
+    .label = 自动铺设混凝土
+    .description = 建筑下方会自动铺设混凝土地基
 
-notification-insufficient-funds = Insufficient funds.
-notification-new-construction-options = New construction options.
-notification-cannot-deploy-here = Cannot deploy here.
-notification-low-power = Low power.
-notification-base-under-attack = Base under attack.
-notification-ally-under-attack = Our ally is under attack.
-notification-harvester-under-attack = Harvester under attack.
-notification-silos-needed = Silos needed.
-notification-no-room-for-new-unit = No room for new unit.
-notification-cannot-build-here = Cannot build here.
-notification-one-of-our-buildings-has-been-captured = One of our buildings has been captured.
+notification-insufficient-funds = 资金不足。
+notification-new-construction-options = 有新的建造项目。
+notification-cannot-deploy-here = 无法在此展开。
+notification-low-power = 电力不足。
+notification-base-under-attack = 基地遭受攻击。
+notification-ally-under-attack = 我方盟友遭受攻击。
+notification-harvester-under-attack = 采集车遭受攻击。
+notification-silos-needed = 需要香料仓。
+notification-no-room-for-new-unit = 没有空间容纳新单位。
+notification-cannot-build-here = 无法在此建造。
+notification-one-of-our-buildings-has-been-captured = 我们的一座建筑被占领。
 
 ## world.yaml
-notification-game-saved = Game saved.
+notification-game-saved = 游戏已保存。
 
 dropdown-map-worms =
-    .label = Worms
-    .description = Worms roam the map, devouring unprepared forces
+    .label = 沙虫
+    .description = 沙虫在战场上游荡，会吞噬毫无防备的部队
 
 options-starting-units =
-    .mcv-only = MCV Only
-    .light-support = Light Support
-    .heavy-support = Heavy Support
-    .carryall = MCV + Carryall
+    .mcv-only = 仅移动建造车
+    .light-support = 轻型支援
+    .heavy-support = 重型支援
+    .carryall = 移动建造车 + 搬运机
 
-resource-spice = Spice
+resource-spice = 香料
 
 faction-random =
-    .name = Any
-    .description = Random House
-    A random house is chosen at the start of the game
+    .name = 任意
+    .description = 随机家族
+    游戏开始时随机选择一个家族
 
 faction-atreides =
-    .name = Atreides
-    .description = House Atreides
-    The noble Atreides, from the water world of Caladan,
-    rely on their Ornithopters to ensure air superiority.
-    They have allied themselves with the Fremen, the fearsome
-    native warriors of Dune who can move undetected in battle.
+    .name = 阿特雷德斯
+    .description = 阿特雷德斯家族
+    高贵的阿特雷德斯家族来自水行星卡拉丹，
+    依靠他们的扑翼机来确保制空权。
+    他们与弗雷曼人结盟——那是沙丘上令人畏惧的
+    土著战士，能在战斗中悄然潜行而不会被发现。
 
-    Faction Variations:
-        - Combat Tanks are balanced in terms of speed and durability
+    家族特性：
+        - 主战坦克在速度与耐久之间较为均衡
 
-    Special Units:
-        - Grenadier
-        - Fremen
-        - Sonic Tank
+    特殊单位：
+        - 掷弹兵
+        - 弗雷曼战士
+        - 音波坦克
 
-    Superweapon:
-        - Airstrike
+    超级武器：
+        - 空袭
 
 faction-harkonnen =
-    .name = Harkonnen
-    .description = House Harkonnen
-    The evil Harkonnen will stop at nothing to gain control of the spice.
-    They rely on brute force and atomic weapons to achieve their goals:
-    wealth, and the destruction of House Atreides.
+    .name = 哈克南
+    .description = 哈克南家族
+    邪恶的哈克南家族为夺取香料控制权不择手段。
+    他们依靠蛮力与原子武器来达成目标：
+    财富，以及摧毁阿特雷德斯家族。
 
-    Faction Variations:
-        - Combat Tanks are more durable but move at a slower speed
+    家族特性：
+        - 主战坦克更耐久，但移动速度更慢
 
-    Special Units:
-        - Sardaukar
-        - Devastator
+    特殊单位：
+        - 萨杜卡
+        - 毁灭者
 
-    Superweapon:
-        - Death Hand Missile
+    超级武器：
+        - 死亡之手导弹
 
 faction-ordos =
-    .name = Ordos
-    .description = House Ordos
-    From the icy world of Sigma Draconis IV, the insidious Ordos are known for
-    their wealth, greed, and treachery. They often turn to mercenaries, sabotage,
-    and forbidden Ixian technologies to gain the upper hand.
+    .name = 奥多斯
+    .description = 奥多斯家族
+    来自冰封星球西格玛·德拉科尼斯四号星的奥多斯家族阴险狡诈，
+    以财富、贪婪与背信弃义著称。他们常常借助雇佣兵、破坏活动
+    以及被禁的伊克斯科技来取得优势。
 
-    Faction Variations:
-        - Trikes are replaced by Raider Trikes
-        - Combat Tanks are faster but less durable
+    家族特性：
+        - 三轮摩托被突袭三轮摩托取代
+        - 主战坦克更快，但耐久更低
 
-    Special Units:
-        - Raider Trike
-        - Stealth Raider Trike
-        - Saboteur
-        - Deviator
+    特殊单位：
+        - 突袭三轮摩托
+        - 隐形突袭三轮摩托
+        - 破坏者
+        - 变节者
 
 faction-corrino =
-    .name = Corrino
+    .name = 科里诺
 
 faction-mercenaries =
-    .name = Mercenaries
+    .name = 雇佣兵
 
 faction-smugglers =
-    .name = Smugglers
+    .name = 走私者
 
 faction-fremen =
-    .name = Fremen
+    .name = 弗雷曼
 
-map-generator-d2k = Map Generator
-map-generator-clear = Clear Terrain
+map-generator-d2k = 地图生成器
+map-generator-clear = 清除地形
 
 ## defaults.yaml
-notification-unit-lost = Unit lost.
-notification-unit-promoted = Unit promoted.
-notification-enemy-building-captured = Enemy building captured.
-notification-primary-building-selected = Primary building selected.
+notification-unit-lost = 单位损失。
+notification-unit-promoted = 单位晋升。
+notification-enemy-building-captured = 敌方建筑已被占领。
+notification-primary-building-selected = 已选定主建筑。
 
 ## aircraft.yaml
 actor-carryall-reinforce =
-    .name = Carryall
+    .name = 搬运机
     .description =
-    Large winged, planet-bound ship
-    Automatically lifts harvesters to and from Spice fields.
-    Lifts vehicles to Repair Pads when ordered to.
+    大型有翼的行星内运输舰
+    自动往返香料田吊运采集车。
+    接到命令时可将车辆吊运至维修台。
 
 actor-carryall-encyclopedia =
-    Automatically transport Harvesters between the Spice Fields and Refineries. They can also pick up units and deliver them to the Repair Pad when ordered to.
+    在香料田与精炼厂之间自动运输采集车。接到命令时也可以吊起其他单位并将其送到维修台。
 
-    The Carryall is a lightly armored transport aircraft. It is vulnerable to missiles and can only be hit by anti-aircraft weapons.
+    搬运机是装甲较薄的运输飞行器。它容易被导弹击中，且只能被防空武器攻击。
 
-actor-frigate-name = Frigate
+actor-frigate-name = 护卫舰
 
 actor-ornithopter =
-    .name = Ornithopter
+    .name = 扑翼机
     .encyclopedia =
-    The fastest aircraft on Dune, it is lightly armored and capable of dropping 500 lb bombs. Highly effective against infantry and lightly armored targets, with the ability to damage other armor types.
+    沙丘上飞得最快的飞行器，装甲较薄，可投掷 500 磅炸弹。对步兵和轻装甲目标极为有效，也能对其他装甲类型造成伤害。
 
-actor-ornithopter-husk-name = Ornithopter
-actor-carryall-husk-name = Carryall
-actor-carryall-huskvtol-name = Carryall
+actor-ornithopter-husk-name = 扑翼机
+actor-carryall-husk-name = 搬运机
+actor-carryall-huskvtol-name = 搬运机
 
 ## arrakis.yaml
-notification-worm-attack = Worm attack.
-notification-worm-sign = Worm sign.
+notification-worm-attack = 沙虫袭击。
+notification-worm-sign = 发现沙虫迹象。
 
-actor-spicebloom-spawnpoint-name = Spice Bloom spawnpoint
-actor-spicebloom-name = Spice Bloom
-actor-sandworm-name = Sandworm
-actor-sietch-name = Fremen Sietch
+actor-spicebloom-spawnpoint-name = 香料花刷新点
+actor-spicebloom-name = 香料花
+actor-sandworm-name = 沙虫
+actor-sietch-name = 弗雷曼穴地
 
 ## defaults.yaml
-meta-vehicle-generic-name = Unit
-meta-husk-generic-name = Destroyed Unit
-meta-aircrafthusk-generic-name = Unit
-meta-infantry-generic-name = Unit
-meta-plane-generic-name = Unit
-meta-building-generic-name = Structure
+meta-vehicle-generic-name = 单位
+meta-husk-generic-name = 被摧毁的单位
+meta-aircrafthusk-generic-name = 单位
+meta-infantry-generic-name = 单位
+meta-plane-generic-name = 单位
+meta-building-generic-name = 建筑
 
 ## husks.yaml
-actor-mcv-husk-name = Mobile Construction Vehicle (Destroyed)
-actor-harvester-husk-name = Spice Harvester (Destroyed)
-actor-siege-tank-husk-name = Siege Tank (Destroyed)
-actor-missile-tank-husk-name = Missile Tank (Destroyed)
-actor-sonic-tank-husk-name = Sonic Tank (Destroyed)
-actor-devastator-husk-name = Devastator (Destroyed)
-actor-deviator-husk-name = Deviator (Destroyed)
-meta-combat-tank-husk-name = Combat Tank (Destroyed)
+actor-mcv-husk-name = 移动建造车（已摧毁）
+actor-harvester-husk-name = 香料采集车（已摧毁）
+actor-siege-tank-husk-name = 攻城坦克（已摧毁）
+actor-missile-tank-husk-name = 导弹坦克（已摧毁）
+actor-sonic-tank-husk-name = 音波坦克（已摧毁）
+actor-devastator-husk-name = 毁灭者（已摧毁）
+actor-deviator-husk-name = 变节者（已摧毁）
+meta-combat-tank-husk-name = 主战坦克（已摧毁）
 
 ## infantry.yaml
 actor-light-inf =
-    .name = Light Infantry
+    .name = 轻步兵
     .description =
-    General-purpose infantry.
-      Strong vs Infantry
-      Weak vs Tanks and Artillery
+    通用步兵。
+      对步兵强
+      对坦克与火炮弱
     .encyclopedia =
-    Lightly armored foot soldiers, equipped with 9mm RP assault rifles. They are effective against infantry and lightly armored vehicles.
+    装甲较薄的步兵，装备 9 毫米 RP 突击步枪。对步兵和轻装甲车辆有效。
 
-    Light Infantry are resistant to missiles and large-caliber guns, but are very vulnerable to high-explosives, fire, and small arms.
+    轻步兵对导弹和大口径火炮有一定抗性，但极易被高爆弹、火焰和轻武器杀伤。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Small
-        - Vision: Very small
-        - Strong vs Light Infantry, Trooper, Missile tank, Deviator
-        - Weak vs Combat tank, Siege tank, Grenadier, Trike, Sonic Tank
+        - 爆炸半径：小
+        - 视野：极小
+        - 对轻步兵、反坦克兵、导弹坦克、变节者强
+        - 对主战坦克、攻城坦克、掷弹兵、三轮摩托、音波坦克弱
 
 actor-engineer =
-    .name = Engineer
+    .name = 工程师
     .description =
-    Infiltrates and captures enemy
-    structures.
-      Strong vs Buildings
-      Weak vs Everything
-      Repairs damaged cliffs
+    渗透并占领敌方
+    建筑。
+      对建筑强
+      对一切弱
+      可修复受损的悬崖
     .encyclopedia =
-    Can be used to capture enemy buildings.
+    可用于占领敌方建筑。
 
-    Engineers are resistant to anti-tank weaponry but are very vulnerable to high-explosives, fire, and small arms.
+    工程师对反坦克武器有一定抗性，但极易被高爆弹、火焰和轻武器杀伤。
 
-    Engineer can reactivate destroyed husk to barely functional state. This allow send husk to nearest repair pad for full repair.
+    工程师可以让被摧毁的残骸恢复到勉强可用的状态，从而把残骸开到最近的维修台进行全面维修。
 
 actor-trooper =
-    .name = Trooper
+    .name = 反坦克兵
     .description =
-    Anti-tank infantry.
-      Strong vs Tanks
-      Weak vs Infantry and Artillery
+    反坦克步兵。
+      对坦克强
+      对步兵与火炮弱
     .encyclopedia =
-    Armed with wire-guided, armor-piercing missile warheads, Troopers are very effective against vehicles and buildings but struggle against infantry.
+    装备有线制导的穿甲导弹战斗部，反坦克兵对车辆和建筑非常有效，但对付步兵较为吃力。
 
-    Troopers are resistant to anti-tank weaponry but very vulnerable to high-explosives, fire and bullet weapons.
+    反坦克兵对反坦克武器有一定抗性，但极易被高爆弹、火焰和子弹武器杀伤。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Medium
-        - Vision: Small
-        - Strong vs  Combat tank, Missile tank, Quad, Trike, Deviator, Buildings, Defenses
-        - Weak vs Siege tank, Light Infantry, Grenadier, Sonic Tank
+        - 爆炸半径：中
+        - 视野：小
+        - 对主战坦克、导弹坦克、四轮导弹车、三轮摩托、变节者、建筑、防御设施强
+        - 对攻城坦克、轻步兵、掷弹兵、音波坦克弱
 
 actor-thumper =
-    .name = Thumper Infantry
+    .name = 震地兵
     .description =
-    Attracts nearby worms when deployed.
-      Unarmed
+    展开后会吸引附近的沙虫。
+      无武装
     .encyclopedia =
-    Deploys a loud hammering device that draws Sandworms to the area.
+    展开一个发出巨大敲击声的装置，把沙虫吸引到该区域。
 
 actor-fremen =
-    .name = Fremen
+    .name = 弗雷曼战士
     .description =
-    Elite infantry unit with assault rifles and rockets.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
-      Special Ability: Invisibility
+    装备突击步枪与火箭的精英步兵。
+      对步兵与车辆强
+      对火炮弱
+      特殊能力：隐形
     .encyclopedia =
-    The native desert warriors of Dune, armed with 10mm Assault Rifles and Rockets. Their firepower is equally effective against infantry and vehicles.
+    沙丘的土著沙漠战士，装备 10 毫米突击步枪与火箭。其火力对步兵和车辆同样有效。
 
-    Fremen units are very vulnerable to high-explosive and bullet weapons.
+    弗雷曼单位极易被高爆武器和子弹武器杀伤。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Medium
-        - Vision: Small
-        - Strong vs Quad, Trike, Missile tank, Combat tank, Devastator Buildings, Defenses
-        - Weak vs Siege tank, Light Infantry, Grenadier, Sonic Tank
+        - 爆炸半径：中
+        - 视野：小
+        - 对四轮导弹车、三轮摩托、导弹坦克、主战坦克、毁灭者、建筑、防御设施强
+        - 对攻城坦克、轻步兵、掷弹兵、音波坦克弱
 
 actor-grenadier =
-    .name = Grenadier
+    .name = 掷弹兵
     .description =
-    Infantry with grenades.
-      Strong vs Buildings and Infantry
-      Weak vs Vehicles
+    装备手榴弹的步兵。
+      对建筑与步兵强
+      对车辆弱
     .encyclopedia =
-    An infantry artillery unit strong against buildings. They have a chance of exploding when killed, so should not be grouped together.
+    对建筑强力的步兵炮兵单位。阵亡时有几率发生爆炸，因此不应集中编队。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Large
-        - Vision: Small
-        - Strong vs Light Infantry, Trike, Missile tank, Combat tank, Buildings, Defenses
-        - Weak vs Siege tank, Combat tank, Sonic Tank, Devastator
+        - 爆炸半径：大
+        - 视野：小
+        - 对轻步兵、三轮摩托、导弹坦克、主战坦克、建筑、防御设施强
+        - 对攻城坦克、主战坦克、音波坦克、毁灭者弱
 
 actor-sardaukar =
-    .name = Sardaukar
+    .name = 萨杜卡
     .description =
-    Elite Corrino assault infantry.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
+    科里诺精英突击步兵。
+      对步兵与车辆强
+      对火炮弱
     .encyclopedia =
-    Powerful heavy troopers equipped with a machine gun that is effective against infantry and a rocket launcher for targeting vehicles. When crushed Unit Explode and damage vehicle above him.
+    强大的重型步兵，装备对付步兵有效的机枪和攻击车辆的火箭发射器。被碾压时会发生爆炸并伤害上方的车辆。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Large
-        - Vision: Small
-        - Strong vs  Trike, Quad, Missile tank, Combat tank, Buildings, Defenses
-        - Weak vs Siege tank, Sonic Tank, Grenadier, Tank Crush
+        - 爆炸半径：大
+        - 视野：小
+        - 对三轮摩托、四轮导弹车、导弹坦克、主战坦克、建筑、防御设施强
+        - 对攻城坦克、音波坦克、掷弹兵、坦克碾压弱
 
 actor-mpsardaukar-description =
-    Elite Harkonnen assault infantry.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
+    哈克南精英突击步兵。
+      对步兵与车辆强
+      对火炮弱
 
 actor-saboteur =
-    .name = Saboteur
+    .name = 破坏者
     .description =
-    Sneaky infantry with explosives.
-    Turns invisible for a limited time.
-      Strong vs Buildings, Vehicles
-      Weak vs Everything
-      Special Ability: Destroys buildings and vehicles
+    携带炸药的潜行步兵。
+    可在限定时间内变为隐形。
+      对建筑与车辆强
+      对一切弱
+      特殊能力：摧毁建筑与车辆
     .encyclopedia =
-    A specialized military unit of House Ordos, capable of demolishing enemy buildings and vehicles upon entry, but dying in the resulting explosion. It can activate self destruction and damage near by enemy units.
+    奥多斯家族的特种军事单位，进入敌方建筑或车辆后可将其炸毁，但自己也会在爆炸中阵亡。它可以启动自毁，伤害附近的敌方单位。
 
-    The Saboteur is resistant to anti-tank weaponry, but very vulnerable to high-explosives, fire, and bullet weapons.
+    破坏者对反坦克武器有一定抗性，但极易被高爆弹、火焰和子弹武器杀伤。
 
 actor-nsfremen-description =
-    Elite infantry unit with assault rifles and rockets.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
+    装备突击步枪与火箭的精英步兵。
+      对步兵与车辆强
+      对火炮弱
 
 ## misc.yaml
-actor-crate-name = Crate
-actor-mpspawn-name = (multiplayer starting point)
-actor-waypoint-name = (waypoint for scripted behavior)
-actor-camera-name = (reveals area to owner)
-actor-wormspawner-name = (worm spawning location)
+actor-crate-name = 补给箱
+actor-mpspawn-name = （多人游戏出生点）
+actor-waypoint-name = （脚本行为路径点）
+actor-camera-name = （向拥有者揭示区域）
+actor-wormspawner-name = （沙虫生成点）
 
 actor-upgrade-conyard =
-    .name = Construction Yard Upgrade
+    .name = 建造厂升级
     .description =
-    Unlocks additional construction options:
-    - Large Concrete Slab
-    - Rocket Turret
+    解锁更多建造项目：
+    - 大型混凝土板
+    - 火箭炮塔
 
 actor-upgrade-barracks =
-    .name = Barracks Upgrade
+    .name = 兵营升级
     .description =
-    Unlocks additional infantry:
-    - Trooper
-    - Engineer
-    - Thumper Infantry
+    解锁更多步兵：
+    - 反坦克兵
+    - 工程师
+    - 震地兵
 
-    Required to unlock faction-specific infantry:
-    - Atreides: Grenadier
-    - Harkonnen: Sardaukar
+    解锁家族专属步兵所需：
+    - 阿特雷德斯：掷弹兵
+    - 哈克南：萨杜卡
 
 actor-upgrade-light =
-    .name = Light Factory Upgrade
+    .name = 轻型工厂升级
     .description =
-    Unlocks additional light units:
-    - Missile Quad
+    解锁更多轻型单位：
+    - 四轮导弹车
 
-    Required to unlock a faction-specific light unit:
-    - Ordos: Stealth Raider Trike
+    解锁家族专属轻型单位所需：
+    - 奥多斯：隐形突袭三轮摩托
 
 actor-upgrade-heavy =
-    .name = Heavy Factory Upgrade
+    .name = 重型工厂升级
     .description =
-    Unlocks additional construction options:
-    - IX Research Center
+    解锁更多建造项目：
+    - 伊克斯研究中心
 
-    Unlocks additional heavy units:
-    - Siege Tank
-    - Missile Tank
-    - MCV
+    解锁更多重型单位：
+    - 攻城坦克
+    - 导弹坦克
+    - 移动建造车
 
 actor-upgrade-hightech =
-    .name = High Tech Factory Upgrade
+    .name = 高科技工厂升级
     .description =
-    Unlocks the Atreides Air Strike superweapon.
+    解锁阿特雷德斯的空袭超级武器。
 
 actor-deathhand =
-    .name = Death Hand
+    .name = 死亡之手
     .encyclopedia =
-    Armed with atomic cluster munitions, it detonates above its target, inflicting great damage over a wide area.
+    装备原子集束弹头，在目标上方引爆，对大片区域造成巨大伤害。
 
 ## structures.yaml
-notification-construction-complete = Construction complete.
-notification-unit-ready = Unit ready.
-notification-repairing = Repairing.
-notification-unit-repaired = Unit repaired.
-notification-select-target = Select target.
-notification-missile-launch-detected = Missile launch detected.
-notification-airstrike-ready = Airstrike ready.
-notification-building-lost = Building lost.
-notification-reinforcements-have-arrived = Reinforcements have arrived.
-notification-death-hand-missile-prepping = Death Hand missile prepping.
-notification-death-hand-missile-ready = Death Hand missile ready.
-notification-fremen-ready = Fremen ready.
-notification-saboteur-ready = Saboteur ready.
+notification-construction-complete = 建造完成。
+notification-unit-ready = 单位就绪。
+notification-repairing = 正在维修。
+notification-unit-repaired = 单位维修完成。
+notification-select-target = 选择目标。
+notification-missile-launch-detected = 侦测到导弹发射。
+notification-airstrike-ready = 空袭就绪。
+notification-building-lost = 建筑损失。
+notification-reinforcements-have-arrived = 增援已抵达。
+notification-death-hand-missile-prepping = 死亡之手导弹准备中。
+notification-death-hand-missile-ready = 死亡之手导弹就绪。
+notification-fremen-ready = 弗雷曼战士就绪。
+notification-saboteur-ready = 破坏者就绪。
 
 meta-concrete =
-    .generic-name = Structure
+    .generic-name = 建筑
     .description =
-    Provides a strong foundation that
-    protects against terrain damage.
+    提供坚固的地基，
+    可防止地形造成的损害。
 
 actor-concrete-a =
-    .name = Concrete Slab
+    .name = 混凝土板
     .encyclopedia =
-    Buildings not constructed on a Concrete Slab will sustain ongoing damage from the harsh desert environment of Dune. While repairs are possible, placing structures on concrete prevents continuous weathering.
+    未建在混凝土板上的建筑会持续受到沙丘严酷环境的侵蚀。虽然可以维修，但把建筑建在混凝土上才能避免持续风化。
 
-    Concrete is vulnerable to most weapons and cannot be repaired once damaged.
+    混凝土对大多数武器都很脆弱，且一旦受损就无法修复。
 
-actor-concrete-b-name = Large Concrete Slab
+actor-concrete-b-name = 大型混凝土板
 
 actor-construction-yard =
-    .name = Construction Yard
-    .description = Produces structures.
+    .name = 建造厂
+    .description = 生产建筑。
     .encyclopedia =
-    Serving as the foundation of any base built on Arrakis, the Construction Yard produces a small amount of power and enables the construction of new structures. Protect this structure! It is critical to the success of your base.
+    作为阿拉基斯上任何基地的根基，建造厂能提供少量电力，并使新建建筑成为可能。请保护这座建筑！它对你基地的成败至关重要。
 
-    Construction yards are fairly strong, but vulnerable to all weapons to varying degrees.
+    建造厂相当坚固，但会不同程度地受到所有武器的伤害。
 
 actor-wind-trap =
-    .name = Wind Trap
+    .name = 风阱
     .description =
-    Supplies power to other
-    structures.
+    为其他建筑
+    提供电力。
     .encyclopedia =
-    Produces power and water for your base. Large, above-ground ducts funnel wind currents underground into massive turbines, which drive power generators and humidity extractors.
+    为你的基地提供电力与水。巨大的地上管道把气流导入地下的巨型涡轮机，驱动发电机与湿度提取器。
 
-    Wind Traps are vulnerable to most weapons.
+    风阱对大多数武器都很脆弱。
 
 actor-barracks =
-    .name = Barracks
-    .description = Trains infantry.
+    .name = 兵营
+    .description = 训练步兵。
     .encyclopedia =
-    Required for producing and training light infantry units, it can be upgraded to train advanced infantry in later missions.
+    生产与训练轻步兵单位所需，可在后续任务中升级以训练高级步兵。
 
-    Barracks are vulnerable to most weapons.
+    兵营对大多数武器都很脆弱。
 
 actor-refinery =
-    .name = Spice Refinery
+    .name = 香料精炼厂
     .description =
-    Harvesters unload Spice here
-    for processing.
+    采集车在这里卸下香料
+    进行加工。
     .encyclopedia =
-    The basis of all Spice production on Dune. Harvesters transport mined Spice to the Refinery where it is converted into credits. Refined Spice is automatically distributed to Silos and Refineries for storage. Each refinery can store Spice. A Spice Harvester is delivered by Carryall once a Refinery is built.
+    沙丘上一切香料生产的基础。采集车把开采的香料运到精炼厂，转化为信用点。精炼后的香料会自动分配到香料仓与精炼厂储存。每座精炼厂都能储存香料。建成精炼厂后，搬运机会送来一辆香料采集车。
 
-    Refineries are vulnerable to most weapons.
+    精炼厂对大多数武器都很脆弱。
 
 actor-silo =
-    .name = Silo
-    .description = Stores excess harvested Spice.
+    .name = 香料仓
+    .description = 储存多余的香料。
     .encyclopedia =
-    Store mined Spice. Any surplus from Refineries is evenly distributed among all available Silos. If storage capacity is exceeded, excess Spice is lost. Destroyed or captured Silos redistribute their contents, provided there is sufficient space.
+    储存开采的香料。精炼厂溢出的香料会平均分配到所有可用的香料仓。若超出储存容量，多余的香料就会损失。香料仓被摧毁或被占领时，其内容物会重新分配，前提是有足够的空间。
 
-    The Spice Silo is vulnerable to most weapons.
+    香料仓对大多数武器都很脆弱。
 
 actor-light-factory =
-    .name = Light Factory
-    .description = Produces light vehicles.
+    .name = 轻型工厂
+    .description = 生产轻型车辆。
     .encyclopedia =
-    Required to produce small, lightly armored combat vehicles. It can be upgraded in later missions to manufacture more advanced light vehicles.
+    生产小型轻装甲战斗车辆所需。可在后续任务中升级以制造更先进的轻型车辆。
 
-    A Light Factory is vulnerable to most weapons.
+    轻型工厂对大多数武器都很脆弱。
 
 actor-heavy-factory =
-    .name = Heavy Factory
-    .description = Produces heavy vehicles.
+    .name = 重型工厂
+    .description = 生产重型车辆。
     .encyclopedia =
-    Enables the construction of heavy vehicles such as Harvesters and Combat Tanks. With upgrades, it unlocks advanced vehicles, though some may require additional buildings.
+    使采集车与主战坦克这类重型车辆得以建造。经过升级后可解锁高级车辆，其中一些可能还需要其他建筑。
 
-    The Heavy Factory is vulnerable to most weapons.
+    重型工厂对大多数武器都很脆弱。
 
 actor-outpost =
-    .name = Outpost
+    .name = 前哨站
     .description =
-    Provides a radar map of the battlefield.
-    Requires power to operate.
-    Detects stealth units.
+    提供战场雷达地图。
+    需要电力才能运作。
+    可侦测隐形单位。
     .encyclopedia =
-    Once enough power is available, the Radar Outpost activates, providing a radar map.
+    只要有足够的电力，雷达前哨站就会启动，提供雷达地图。
 
-    The Radar Outpost is vulnerable to most weapons.
+    雷达前哨站对大多数武器都很脆弱。
 
 actor-starport =
-    .name = Starport
-    .description = Dropzone for quick reinforcements, at a price.
+    .name = 星港
+    .description = 快速增援的投放点，但要付出代价。
     .encyclopedia =
-    Unlocks intergalactic trade with the CHOAM Merchants' Guild, where vehicles and airborne units can be purchased at varying rates. This facility is essential for acquiring units from the Guild.
+    解锁与 CHOAM 商会之间的星际贸易，可以用浮动价格购买车辆与飞行器单位。这座设施是从商会获取单位的关键。
 
-    Even with heavy armor, the Starport is vulnerable to most weapons.
+    即便装甲厚重，星港对大多数武器也很脆弱。
 
 actor-wall =
-    .name = Concrete Wall
-    .generic-name = Structure
-    .description = Stops units and blocks enemy fire.
+    .name = 混凝土墙
+    .generic-name = 建筑
+    .description = 阻挡单位并拦下敌方火力。
     .encyclopedia =
-    The most effective defensive barriers on Dune, blocking tank fire and impeding unit movement.
+    沙丘上最有效的防御屏障，能挡下坦克炮火并阻碍单位移动。
 
-    Walls can only be damaged by explosive weapons, missiles and shells. Similar to Concrete Slabs, they cannot be repaired once damaged.
+    墙只能被爆炸性武器、导弹和炮弹破坏。与混凝土板类似，一旦受损就无法修复。
 
 actor-medium-gun-turret =
-    .name = Gun Turret
+    .name = 炮塔
     .description =
-    Defensive structure. Detects stealth units.
-      Strong vs Light vehicles
-      Medium vs Infantry
-      Weak vs Tanks and Aircraft
+    防御建筑。可侦测隐形单位。
+      对轻型车辆强
+      对步兵中
+      对坦克与飞行器弱
     .encyclopedia =
-    A medium-range weapon that is effective against all types of vehicle, particularly heavily armored ones. It automatically fires upon any enemy unit within its range and requires power to operate.
+    中程武器，对各种车辆都有效，对重装甲车辆尤为有效。它会自动向射程内的任何敌方单位开火，运作需要电力。
 
-    The Gun Turret is resistant to small arms and explosive weapons, but vulnerable to missiles and heavy explosives.
+    炮塔对小口径武器和爆炸性武器有一定抗性，但易被导弹和重型炸药破坏。
 
 actor-large-gun-turret =
-    .name = Rocket Turret
+    .name = 火箭炮塔
     .description =
-    Defensive structure. Detects stealth units.
-    Requires power to operate.
-      Strong vs Tanks, Aircraft, Moving targets
-      Weak vs Infantry
+    防御建筑。可侦测隐形单位。
+    需要电力才能运作。
+      对坦克、飞行器、移动目标强
+      对步兵弱
     .encyclopedia =
-    An enhanced defensive structure with a longer range and faster rate of fire than the Gun Turret. Its advanced targeting system requires power to operate.
+    经过强化的防御建筑，射程比炮塔更远、射速更快。其先进的瞄准系统需要电力才能运作。
 
-    The Rocket Turret is resistant to firearms and explosive weapons, but vulnerable to missiles and high-caliber guns.
+    火箭炮塔对枪械和爆炸性武器有一定抗性，但易被导弹和大口径火炮破坏。
 
 actor-repair-pad =
-    .name = Repair Pad
+    .name = 维修台
     .description =
-    Repairs vehicles.
-    Allows MCVs to be built.
+    维修车辆。
+    使移动建造车可以建造。
     .encyclopedia =
-    Repairs units for a fraction of their production cost.
+    以生产成本的一小部分为代价维修单位。
 
-    The Repair Pad is vulnerable to most weapons.
+    维修台对大多数武器都很脆弱。
 
 actor-high-tech-factory =
-    .name = High Tech Factory
-    .description = Unlocks advanced technology.
-    .airstrikepower-name = Air Strike
-    .airstrikepower-description = Ornithopters bomb the target.
+    .name = 高科技工厂
+    .description = 解锁先进科技。
+    .airstrikepower-name = 空袭
+    .airstrikepower-description = 扑翼机轰炸目标。
     .encyclopedia =
-    Produces airborne units, and is required to build Carryalls. House Atreides can upgrade this facility to build Ornithopters for air strikes in later missions.
+    生产飞行器单位，也是建造搬运机的前提。阿特雷德斯家族可以在后续任务中升级该设施，建造扑翼机以发动空袭。
 
-    The High Tech Factory is vulnerable to most weapons.
+    高科技工厂对大多数武器都很脆弱。
 
 actor-research-centre =
-    .name = IX Research Center
-    .description = Unlocks advanced tanks.
+    .name = 伊克斯研究中心
+    .description = 解锁高级坦克。
     .encyclopedia =
-    Provides technology upgrades for both structures and vehicles. This facility is required to develop advanced special weapons and prototypes.
+    为建筑与车辆提供科技升级。研发高级特殊武器与原型机都需要这座设施。
 
-    The IX Research Center is vulnerable to most weapons.
+    伊克斯研究中心对大多数武器都很脆弱。
 
 actor-palace =
-    .name = Palace
-    .description = Unlocks elite infantry and weapons.
+    .name = 宫殿
+    .description = 解锁精英步兵与武器。
     .encyclopedia =
-    Serves as the command center once built, offering additional options and special weapons.
+    建成后作为指挥中心，提供额外的选项与特殊武器。
 
-    Even with heavy armor, the Palace is vulnerable to most weapons.
-    .nukepower-name = Death Hand
-    .nukepower-description = Launches an atomic missile at a target location.
-    .produceactorpower-fremen-name = Recruit Fremen
-    .produceactorpower-fremen-description = Elite infantry unit with assault rifles and rockets.
-      Strong vs Infantry and Vehicles
-      Weak vs Artillery
-      Special Ability: Invisibility
-    .produceactorpower-saboteur-name = Recruit Saboteur
-    .produceactorpower-saboteur-description = Sneaky infantry with explosives.
-    Can be deployed to become invisible for a limited time.
-      Strong vs Buildings
-      Weak vs Everything
-      Special Ability: Destroys buildings
+    即便装甲厚重，宫殿对大多数武器也很脆弱。
+    .nukepower-name = 死亡之手
+    .nukepower-description = 向目标位置发射一枚原子导弹。
+    .produceactorpower-fremen-name = 招募弗雷曼战士
+    .produceactorpower-fremen-description = 装备突击步枪与火箭的精英步兵。
+      对步兵与车辆强
+      对火炮弱
+      特殊能力：隐形
+    .produceactorpower-saboteur-name = 招募破坏者
+    .produceactorpower-saboteur-description = 携带炸药的潜行步兵。
+    展开后可在限定时间内变为隐形。
+      对建筑强
+      对一切弱
+      特殊能力：摧毁建筑
 
 ## vehicles.yaml
 actor-mcv =
-    .name = Mobile Construction Vehicle
+    .name = 移动建造车
     .description =
-    Deploys into a Construction Yard.
-      Unarmed
+    展开后成为建造厂。
+      无武装
     .encyclopedia =
-    Must be driven to an area where it can be deployed. After finding a suitable rock surface, the MCV can be transformed into a Construction Yard.
+    必须开到可以展开的区域。找到合适的岩石地面后，移动建造车就能变形成建造厂。
 
-    MCVs are resistant to bullets and light-explosives. They are vulnerable to missiles and high-caliber guns.
+    移动建造车对子弹和轻型爆炸物有一定抗性。它易被导弹和大口径火炮破坏。
 
 actor-harvester =
-    .name = Spice Harvester
+    .name = 香料采集车
     .description =
-    Collects Spice for processing.
-      Unarmed
+    采集香料以供加工。
+      无武装
     .encyclopedia =
-    Resistant to bullets, and to some degree, high explosives. They are vulnerable to missiles and high-caliber guns.
+    对子弹以及一定程度上的高爆物有抗性。它易被导弹和大口径火炮破坏。
 
-    A Harvester is included with a Refinery.
+    建成精炼厂时会附带一辆采集车。
 
 actor-trike =
-    .name = Trike
+    .name = 三轮摩托
     .description =
-    Fast scout.
-      Strong vs Infantry
-      Weak vs Tanks
+    快速侦察车。
+      对步兵强
+      对坦克弱
     .encyclopedia =
-    Lightly armored, three-wheeled vehicles armed with heavy machine guns, effective against infantry and lightly armored vehicles.
+    轻装甲三轮车辆，装备重机枪，对步兵和轻装甲车辆有效。
 
-    Trikes are vulnerable to most weapons, high-caliber guns are slightly less effective against them.
+    三轮摩托易被大多数武器破坏，但大口径火炮对它的效果略差。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Small
-        - Vision: Large
-        - Strong vs Light Infantry, Trooper, Missile tank, Deviator
-        - Weak vs Combat tank, Siege tank, Grenadier, Sardaukars
+        - 爆炸半径：小
+        - 视野：大
+        - 对轻步兵、反坦克兵、导弹坦克、变节者强
+        - 对主战坦克、攻城坦克、掷弹兵、萨杜卡弱
 
-    Tip: Trike have 0.5 range advantage against light infantry. Move them back as soon as light infantry come too close.
+    提示：三轮摩托对轻步兵有 0.5 格射程优势。一旦轻步兵靠得太近，就立刻把它后撤。
 
 actor-quad =
-    .name = Missile Quad
+    .name = 四轮导弹车
     .description =
-    Missile Scout.
-      Strong vs Vehicles
-      Weak vs Infantry, Tanks
+    导弹侦察车。
+      对车辆强
+      对步兵、坦克弱
     .encyclopedia =
-    Superior to the Trike in both armor and firepower, the Quad is a four-wheeled vehicle firing armor-piercing rockets. It is effective against most vehicles.
+    在装甲和火力上都优于三轮摩托，四轮导弹车是一种发射穿甲火箭的四轮车辆。它对大多数车辆都有效。
 
-    Quads are resistant to bullets and, to a lesser degree, explosives. They are vulnerable to missiles and high-caliber guns.
+    四轮导弹车对子弹以及一定程度上的爆炸物有抗性。它易被导弹和大口径火炮破坏。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Medium
-        - Vision: Medium
-        - Strong vs  Siege tanks, Sonic Tanks, Buildings.
-        - Weak vs Combat tanks, Troopers, Missile tanks
+        - 爆炸半径：中
+        - 视野：中
+        - 对攻城坦克、音波坦克、建筑强
+        - 对主战坦克、反坦克兵、导弹坦克弱
 
-    Tip: Quad Has big inaccuracy against moving targets. Get as close to the target as possible to get maximum damage.
+    提示：四轮导弹车对移动目标精度很差。尽量靠近目标以获得最大伤害。
 
 actor-siege-tank =
-    .name = Siege Tank
+    .name = 攻城坦克
     .description =
-    Siege Artillery.
-      Strong vs Infantry and Buildings
-      Weak vs Tanks
+    攻城炮兵。
+      对步兵与建筑强
+      对坦克弱
     .encyclopedia =
-    Incredibly effective against infantry and lightly armored vehicles, but struggles against heavily armored targets. It has a long firing range.
+    对步兵和轻装甲车辆极其有效，但对付重装甲目标较为吃力。它拥有很长的射程。
 
-    Siege Tanks are resistant to bullets, and to some degree, explosives. They are vulnerable to missiles and high-caliber guns.
+    攻城坦克对子弹以及一定程度上的爆炸物有抗性。它易被导弹和大口径火炮破坏。
 
-    Big loads of high explosive shells are reason of big explosion after vehicle is destroyed
+    装载大量高爆弹药，是车辆被摧毁后发生剧烈爆炸的原因
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Large
-        - Vision: Large
-        - Strong vs any Infantry, Trike, Deviator
-        - Weak vs Combat tank, Quad, Missile tank
+        - 爆炸半径：大
+        - 视野：大
+        - 对任何步兵、三轮摩托、变节者强
+        - 对主战坦克、四轮导弹车、导弹坦克弱
 
-    Tip: Siege tank can shoot beyound they vision range.
+    提示：攻城坦克可以打到视野范围之外。
 
 actor-missile-tank =
-    .name = Missile Tank
+    .name = 导弹坦克
     .description =
-    Rocket Artillery.
-      Strong vs Vehicles, Buildings and Aircraft
-      Weak vs Infantry
+    火箭炮兵。
+      对车辆、建筑与飞行器强
+      对步兵弱
     .encyclopedia =
-    Shoots down aircraft and is effective against most targets, except infantry.
+    能击落飞行器，对除步兵以外的大多数目标都有效。
 
-    Missile Tanks are vulnerable to most weapons, high-caliber guns are slightly less effective.
+    导弹坦克易被大多数武器破坏，大口径火炮对它的效果略差。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Medium
-        - Vision: Large
-        - Strong vs Combat tank, Devastator, Quad
-        - Weak vs any Infantry type, Trike, Stealth Raider
+        - 爆炸半径：中
+        - 视野：大
+        - 对主战坦克、毁灭者、四轮导弹车强
+        - 对任何类型的步兵、三轮摩托、隐形突袭三轮摩托弱
 
-    Tip: Missile tank can shoot beyond they vision range.
+    提示：导弹坦克可以打到视野范围之外。
 
 
 actor-sonic-tank =
-    .name = Sonic Tank
+    .name = 音波坦克
     .description =
-    Fires sonic shocks.
-      Strong vs Infantry and Vehicles
-      Weak vs Tanks, Rocket Artillery
+    发射音波震荡。
+      对步兵与车辆强
+      对坦克、火箭炮弱
     .encyclopedia =
-    Most effective against infantry and lightly armored vehicles, but weaker against armored targets.
+    对步兵和轻装甲车辆最有效，但对装甲目标较弱。
 
-    Its sonic waves damage all units in their path.
+    它的音波会伤害行进路径上的所有单位。
 
-    Resistant to bullets and small-explosives, but vulnerable to missiles and high-caliber guns.
+    对子弹和小型爆炸物有抗性，但易被导弹和大口径火炮破坏。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Very large
-        - Vision: Medium
-        - Strong: any Infantry, Siege tank, Missile tank, Deviator
-        - Weak vs Combat tank, Quad, Devastator
+        - 爆炸半径：极大
+        - 视野：中
+        - 对任何步兵、攻城坦克、导弹坦克、变节者强
+        - 对主战坦克、四轮导弹车、毁灭者弱
 
-    Tip: Sonic wave strength increase with range. Try shoot at maximum range to get maximum damage.
+    提示：音波强度随距离增加。尽量在最大射程上开火以获得最大伤害。
 
 actor-devastator =
-    .name = Devastator
+    .name = 毁灭者
     .description =
-    Super Heavy Tank.
-      Strong vs Tanks
-      Weak vs Rocket Artillery
+    超重型坦克。
+      对坦克强
+      对火箭炮弱
     .encyclopedia =
-    As the most powerful tank on Dune, the Devastator is slow but highly effective against most units. It fires dual plasma charges and can self-destruct on command, damaging nearby units and structures.
+    作为沙丘上最强大的坦克，毁灭者虽慢，但对大多数单位都极其有效。它发射双重等离子弹，并能按命令自毁，伤害附近的单位与建筑。
 
-    Resistant to bullets and high explosives, but vulnerable to missiles and high-caliber guns.
+    对子弹和高爆物有抗性，但易被导弹和大口径火炮破坏。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Large
-        - Vision: Medium
-        - Strong: Combat tank, Siege tank, Light infantry, Sonic Tank
-        - Weak vs Troopers, Missile tank, Deviator
+        - 爆炸半径：大
+        - 视野：中
+        - 对主战坦克、攻城坦克、轻步兵、音波坦克强
+        - 对反坦克兵、导弹坦克、变节者弱
 
-    Tip: Devastator is vulnerable against lots of Troopers. Use selfdestruct instead.
+    提示：毁灭者面对大批反坦克兵时很脆弱。改用自毁吧。
 
 actor-raider =
-    .name = Raider Trike
+    .name = 突袭三轮摩托
     .description =
-    Improved Scout.
-      Strong vs Infantry and Light Vehicles
-      Weak vs Tanks
+    改进型侦察车。
+      对步兵与轻型车辆强
+      对坦克弱
     .encyclopedia =
-    Raider Trikes, upgraded by House Ordos, have enhanced firepower, speed, and armor. Equipped with dual 20mm cannons, they are strong against infantry and lightly armored vehicles.
+    由奥多斯家族升级的突袭三轮摩托拥有更强的火力、速度与装甲。装备双联 20 毫米机炮，对步兵和轻装甲车辆很强。
 
-    Raiders are vulnerable to most weapons, though high-caliber guns (combat tanks) are slightly less effective against them.
+    突袭三轮摩托易被大多数武器破坏，不过大口径火炮（主战坦克）对它的效果略差。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: small
-        - Vision: Large
-        - Strong vs Light Infantry, Trooper, Missile tank, Deviator, Trike
-        - Weak vs Combat tank, Siege tank, Grenadier, Sardaukars, Quad
+        - 爆炸半径：小
+        - 视野：大
+        - 对轻步兵、反坦克兵、导弹坦克、变节者、三轮摩托强
+        - 对主战坦克、攻城坦克、掷弹兵、萨杜卡、四轮导弹车弱
 
 actor-stealth-raider =
-    .name = Stealth Raider Trike
+    .name = 隐形突袭三轮摩托
     .description =
-    Invisible Raider Trike.
-      Strong vs Infantry and Light Vehicles
-      Weak vs Tanks
+    隐形的突袭三轮摩托。
+      对步兵与轻型车辆强
+      对坦克弱
     .encyclopedia =
-    A cloaked version of the Raider, good for stealth attacks. It uncloaks when it fires its machine guns.
+    突袭三轮摩托的隐形版本，适合发动潜袭。它开火时会解除隐形。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Small
-        - Vision: Large
-        - Strong vs Light Infantry, Trooper, Missile tank, Deviator, Trike
-        - Weak vs Combat tank, Siege tank, Grenadier, Sardaukars
+        - 爆炸半径：小
+        - 视野：大
+        - 对轻步兵、反坦克兵、导弹坦克、变节者、三轮摩托强
+        - 对主战坦克、攻城坦克、掷弹兵、萨杜卡弱
 
-    Tip: Siege and Missile tanks can shoot beyound they vision. Use Stealth raider to extend they vision so they can shoot at maximum range.
+    提示：攻城坦克和导弹坦克可以打到视野范围之外。用隐形突袭三轮摩托为它们扩展视野，它们就能在最大射程上开火。
 
 actor-deviator =
-    .name = Deviator
+    .name = 变节者
     .description =
-    Fires a warhead that changes the
-    allegiance of enemy vehicles.
+    发射可使敌方车辆
+    改变效忠对象弹头。
     .encyclopedia =
-    Fires missiles that release a silicon cloud, temporarily altering the allegiance of targeted vehicles. Personnel are only slightly affected by the cloud.
+    发射会释放硅雾的导弹，暂时改变被命中车辆的效忠对象。人员受硅雾影响很小。
 
-    The Deviator is vulnerable to most weapons, high-caliber guns are slightly less effective.
+    变节者易被大多数武器破坏，大口径火炮对它的效果略差。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: Small
-        - Vision: Medium
-        - Strong vs Combat tank,  Quad, Devastator, Missile tank
-        - Weak vs any infantry, Missile tank, Sonic Tank, Trike
+        - 爆炸半径：小
+        - 视野：中
+        - 对主战坦克、四轮导弹车、毁灭者、导弹坦克强
+        - 对任何步兵、导弹坦克、音波坦克、三轮摩托弱
 
-    Tip: Deviator reload time is very long. You Hold fire for some Deviators in your mix to always have missile ready when opportunity rise.
+    提示：变节者的装填时间非常长。在编队中让部分变节者保持停火，以便机会出现时随时都有导弹可用。
 
 
 meta-combat-tank-description =
-    Main Battle Tank.
-      Strong vs Tanks
-      Weak vs Infantry
+    主战坦克。
+      对坦克强
+      对步兵弱
 
 actor-combat-tank-a =
-    .name = Atreides Combat Tank
+    .name = 阿特雷德斯主战坦克
     .encyclopedia =
-    Effective against most vehicles but less suited against lightly armored targets.
+    对大多数车辆有效，但对付轻装甲目标略显不足。
 
-    Resistant to bullets and heavy explosives, but vulnerable to missiles and high-caliber guns. Atreides Combat Tank is good compromise between mobility and Armor with slight range advantage.
+    对子弹和重型炸药有抗性，但易被导弹和大口径火炮破坏。阿特雷德斯主战坦克是机动性与装甲之间不错的折中，并且有稍远的射程。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: medium
-        - Vision: Medium
-        - Strong vs Combat tank, Siege tank, Quad, Sonic Tank
-        - Weak vs Trooper, Missile tank, Devastator, Deviator
+        - 爆炸半径：中
+        - 视野：中
+        - 对主战坦克、攻城坦克、四轮导弹车、音波坦克强
+        - 对反坦克兵、导弹坦克、毁灭者、变节者弱
 
-    Atreides tank bonus: better range
+    阿特雷德斯坦克加成：射程更远
 
 actor-combat-tank-h =
-    .name = Harkonnen Combat Tank
+    .name = 哈克南主战坦克
     .encyclopedia =
-    Effective against most vehicles but less suited against lightly armored targets.
+    对大多数车辆有效，但对付轻装甲目标略显不足。
 
-    Stronger than its counterparts, but also slower and with lower rate of fire.
+    比同类更强，但也更慢、射速更低。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: medium
-        - Vision: Medium
-        - Strong vs Combat tank, Siege tank, Quad, Sonic Tank
-        - Weak vs Trooper, Missile tank, Devastator, Deviator
+        - 爆炸半径：中
+        - 视野：中
+        - 对主战坦克、攻城坦克、四轮导弹车、音波坦克强
+        - 对反坦克兵、导弹坦克、毁灭者、变节者弱
 
-    Harkonnen tank bonus: Stronger Armor
+    哈克南坦克加成：装甲更强
 
 actor-combat-tank-o =
-    .name = Ordos Combat Tank
+    .name = 奥多斯主战坦克
     .encyclopedia =
-    Effective against most vehicles but less suited against lightly armored targets.
+    对大多数车辆有效，但对付轻装甲目标略显不足。
 
-    The fastest variant of Combat Tank, but also the weakest. Best rate of fire than its counterparts.
+    速度最快的主战坦克，但也是最弱的。射速优于同类。
 
-    Summary:
+    概要：
 
-        - Explosion Radius: medium
-        - Vision: Medium
-        - Strong vs Combat tank, Siege tank, Quad, Sonic Tank
-        - Weak vs Trooper, Missile tank, Devastator, Deviator
+        - 爆炸半径：中
+        - 视野：中
+        - 对主战坦克、攻城坦克、四轮导弹车、音波坦克强
+        - 对反坦克兵、导弹坦克、毁灭者、变节者弱
 
-    Ordos tank bonus: rate of fire
+    奥多斯坦克加成：射速
 
 meta-destroyabletile =
-    .generic-name = Passage (destroyable)
-    .name = Passage (destroyable)
+    .generic-name = 通路（可破坏）
+    .name = 通路（可破坏）
 
 meta-destroyedtile =
-    .generic-name = Passage (repairable)
-    .name = Passage (repairable)
+    .generic-name = 通路（可修复）
+    .name = 通路（可修复）
 
 ## ai.yaml
 bot-omnius =
-    .name = Omnius
+    .name = 奥姆纽斯
 
 bot-vidius =
-    .name = Vidious
+    .name = 维迪乌斯
 
 bot-gladius =
-    .name = Gladius
+    .name = 格拉迪乌斯
 
 ## map-generators.yaml
-label-random-map = Random Map
-label-clear-map-generator-option-tile = Tile
+label-random-map = 随机地图
+label-clear-map-generator-option-tile = 地块
 label-clear-map-generator-choice-tile-sand =
-   .label = Sand
+   .label = 沙地
 label-clear-map-generator-choice-tile-concrete =
-   .label = Concrete
+   .label = 混凝土
 label-clear-map-generator-choice-tile-dune =
-   .label = Dune
+   .label = 沙丘
 label-clear-map-generator-choice-tile-rock =
-   .label = Rock
+   .label = 岩石
 label-clear-map-generator-choice-tile-platform =
-   .label = Platform
+   .label = 平台
 
-label-d2k-map-generator-option-seed = Seed
-label-d2k-map-generator-option-terrain-type = Terrain Type
+label-d2k-map-generator-option-seed = 随机种子
+label-d2k-map-generator-option-terrain-type = 地形类型
 label-d2k-map-generator-choice-terrain-type-rocky =
-   .label = Rocky
+   .label = 岩石
 label-d2k-map-generator-choice-terrain-type-rough =
-   .label = Rough
+   .label = 崎岖
 label-d2k-map-generator-choice-terrain-type-flat =
-   .label = Flat
+   .label = 平坦
 label-d2k-map-generator-choice-terrain-type-pockets =
-   .label = Pockets
-label-d2k-map-generator-option-players = Players
+   .label = 凹地
+label-d2k-map-generator-option-players = 玩家数
 
-label-d2k-map-generator-option-symmetry = Symmetry
+label-d2k-map-generator-option-symmetry = 对称方式
 label-d2k-map-generator-choice-mirror-none =
-   .label = None
+   .label = 无
 label-d2k-map-generator-choice-symmetry-mirror-horizontal =
-   .label = Mirror Horizontal
+   .label = 水平镜像
 label-d2k-map-generator-choice-symmetry-mirror-vertical =
-   .label = Mirror Vertical
+   .label = 垂直镜像
 label-d2k-map-generator-choice-symmetry-mirror-diagonal-tl =
-   .label = Mirror Diagonal (Top-Left)
+   .label = 对角镜像（左上）
 label-d2k-map-generator-choice-symmetry-mirror-diagonal-tr =
-   .label = Mirror Diagonal (Top-Right)
+   .label = 对角镜像（右上）
 label-d2k-map-generator-choice-symmetry-mirror-2-rotations =
-   .label = 2 Rotations
+   .label = 旋转 2 次
 label-d2k-map-generator-choice-symmetry-mirror-3-rotations =
-   .label = 3 Rotations
+   .label = 旋转 3 次
 label-d2k-map-generator-choice-symmetry-mirror-4-rotations =
-   .label = 4 Rotations
+   .label = 旋转 4 次
 label-d2k-map-generator-choice-symmetry-mirror-5-rotations =
-   .label = 5 Rotations
+   .label = 旋转 5 次
 label-d2k-map-generator-choice-symmetry-mirror-6-rotations =
-   .label = 6 Rotations
+   .label = 旋转 6 次
 label-d2k-map-generator-choice-symmetry-mirror-7-rotations =
-   .label = 7 Rotations
+   .label = 旋转 7 次
 label-d2k-map-generator-choice-symmetry-mirror-8-rotations =
-   .label = 8 Rotations
+   .label = 旋转 8 次
 
-label-d2k-map-generator-option-resources = Resources
+label-d2k-map-generator-option-resources = 资源
 label-d2k-map-generator-choice-resources-none =
-   .label = None
+   .label = 无
 label-d2k-map-generator-choice-resources-low =
-   .label = Low
+   .label = 低
 label-d2k-map-generator-choice-resources-medium =
-   .label = Medium
+   .label = 中
 label-d2k-map-generator-choice-resources-high =
-   .label = High
+   .label = 高
 label-d2k-map-generator-choice-resources-very-high =
-   .label = Very High
+   .label = 极高
 label-d2k-map-generator-choice-resources-full =
-   .label = Full
+   .label = 全满
 
-label-d2k-map-generator-option-worms = Worms
+label-d2k-map-generator-option-worms = 沙虫
 label-d2k-map-generator-choice-worms-none =
-   .label = None
+   .label = 无
 label-d2k-map-generator-choice-worms-low =
-   .label = Low
+   .label = 低
 label-d2k-map-generator-choice-worms-medium =
-   .label = Medium
+   .label = 中
 label-d2k-map-generator-choice-worms-high =
-   .label = High
+   .label = 高
 
-label-d2k-map-generator-option-density = Density
+label-d2k-map-generator-option-density = 密度
 label-d2k-map-generator-choice-density-players =
-   .label = Scale with players
+   .label = 随玩家数缩放
 label-d2k-map-generator-choice-density-area-and-players =
-   .label = Scale with size and players
+   .label = 随地图尺寸与玩家数缩放
 label-d2k-map-generator-choice-density-area-very-low =
-   .label = Very Low
+   .label = 极低
 label-d2k-map-generator-choice-density-area-low =
-   .label = Low
+   .label = 低
 label-d2k-map-generator-choice-density-area-medium =
-   .label = Medium
+   .label = 中
 label-d2k-map-generator-choice-density-area-high =
-   .label = High
+   .label = 高
 label-d2k-map-generator-choice-density-area-very-high =
-   .label = Very High
+   .label = 极高

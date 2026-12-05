@@ -1,753 +1,755 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## assetbrowser.yaml
-label-assetbrowser-title = Asset Browser
-label-assetbrowser-source-selector-desc = Select asset source
-dropdownbutton-assetbrowser-source-selector = Folders
-dropdownbutton-assetbrowser-asset-types-dropdown = Asset types
-label-assetbrowser-filename-desc = Filter by name
-label-assetbrowser-sprite-scale = Scale:
-label-assetbrowser-palette-desc = Palette:
-label-assetbrowser-sprite-bg-error = Error displaying file. See assetbrowser.log for details.
+label-assetbrowser-title = 资源浏览器
+label-assetbrowser-source-selector-desc = 选择资源来源
+dropdownbutton-assetbrowser-source-selector = 文件夹
+dropdownbutton-assetbrowser-asset-types-dropdown = 资源类型
+label-assetbrowser-filename-desc = 按名称筛选
+label-assetbrowser-sprite-scale = 缩放:
+label-assetbrowser-palette-desc = 调色板:
+label-assetbrowser-sprite-bg-error = 显示文件时出错。详情请查看 assetbrowser.log。
 
 ## color-picker.yaml
-button-color-chooser-random = Random
-button-color-chooser-store = Store
-button-color-chooser-mixer-tab = Mixer
-button-color-chooser-palette-tab = Palette
-label-preset-header = Preset Colors
-label-custom-header = Custom Colors
+button-color-chooser-random = 随机
+button-color-chooser-store = 保存
+button-color-chooser-mixer-tab = 调色
+button-color-chooser-palette-tab = 色板
+label-preset-header = 预设颜色
+label-custom-header = 自定义颜色
 
 ## confirmation-dialogs.yaml
-button-prompt-confirm = Confirm
-button-prompt-other = Restart
-button-text-input-prompt-accept = OK
+button-prompt-confirm = 确认
+button-prompt-other = 重启
+button-text-input-prompt-accept = 确定
 
 ## connection.yaml
-label-connectionfailed-panel-password = Password:
-button-connectionfailed-panel-abort = Abort
-label-connecting-panel-title = Connecting
-button-connecting-panel-abort = Abort
-label-connection-switchmod-panel-title = Switch Mod
-label-connection-switchmod-panel-desc = This server is running a different mod:
-label-connection-switchmod-panel-desc2 = Switch mods and join server?
-button-connection-switchmod-panel-switch = Switch
-button-connection-switchmod-panel-abort = Abort
+label-connectionfailed-panel-password = 密码:
+button-connectionfailed-panel-abort = 中止
+label-connecting-panel-title = 正在连接
+button-connecting-panel-abort = 中止
+label-connection-switchmod-panel-title = 切换模组
+label-connection-switchmod-panel-desc = 该服务器运行的是另一个模组:
+label-connection-switchmod-panel-desc2 = 是否切换模组并加入服务器?
+button-connection-switchmod-panel-switch = 切换
+button-connection-switchmod-panel-abort = 中止
 
 ## credits.yaml
 label-openra = OpenRA
-label-credits-title = Credits
+label-credits-title = 制作人员
 
 ## editor.yaml
-label-new-map-bg-title = New Map
-label-new-map-bg-tileset = Environment:
-label-new-map-bg-width = Width:
-label-new-map-bg-height = Height:
-button-new-map-bg-create = Create
+label-new-map-bg-title = 新建地图
+label-new-map-bg-tileset = 地形环境:
+label-new-map-bg-width = 宽度:
+label-new-map-bg-height = 高度:
+button-new-map-bg-create = 创建
 
-label-save-map-panel-heading = Save Map
-label-save-map-panel-title = Title:
-label-save-map-panel-author = Author:
-label-save-map-panel-visibility = Visibility:
-dropdownbutton-save-map-panel-visibility-dropdown = Map Visibility
-label-save-map-panel-directory = Directory:
-label-save-map-panel-filename = Filename:
-button-save-map-panel = Save
-label-actor-edit-panel-id = ID
-button-container-ok = OK
-label-tiles-bg-search = Search:
-label-bg-filter = Filter:
-label-actors-bg-search = Search:
-label-actor-bg-owner = Owner:
-label-area-selection = Area Selection
-label-area-info = Area Info
-label-selected-area-diagonal = Diagonal:
-label-selected-area-resources = Resources:
-label-selection-filters = Filters
-label-filter-terrain = Terrain
-label-filter-resources = Resources
-label-filter-actors = Actors
-label-tool-bg-category = Tool:
-button-marker-tiles-clear-current = Clear Current
-button-marker-tiles-clear-all = Clear All
-label-marker-layer-num-sides = Number of Sides
-label-marker-alpha = Tile Alpha
-label-marker-mirror-mode = Mirror Mode
-label-marker-axis-angle = Axis Angle
-button-map-generator-generate = Generate
-button-map-generator-generate-random = Generate Random
-label-tiling-path-type-start = Start type
-label-tiling-path-type-inner = Inner type
-label-tiling-path-type-end = End type
-label-tiling-path-deviation = Deviation limit
-checkbox-tiling-path-allow-end-deviation = Allow end point deviation
-checkbox-tiling-path-closed-loops = Loops use only inner types
-button-tiling-path-reverse = Reverse path
-button-tiling-path-reset = Discard path
-button-tiling-path-randomize = Re-randomize tiling
-button-tiling-path-paint = Paint tiling to map
+label-save-map-panel-heading = 保存地图
+label-save-map-panel-title = 标题:
+label-save-map-panel-author = 作者:
+label-save-map-panel-visibility = 可见性:
+dropdownbutton-save-map-panel-visibility-dropdown = 地图可见性
+label-save-map-panel-directory = 目录:
+label-save-map-panel-filename = 文件名:
+button-save-map-panel = 保存
+label-actor-edit-panel-id = 编号
+button-container-ok = 确定
+label-tiles-bg-search = 搜索:
+label-bg-filter = 筛选:
+label-actors-bg-search = 搜索:
+label-actor-bg-owner = 归属:
+label-area-selection = 区域选择
+label-area-info = 区域信息
+label-selected-area-diagonal = 对角线:
+label-selected-area-resources = 资源:
+label-selection-filters = 筛选
+label-filter-terrain = 地形
+label-filter-resources = 资源
+label-filter-actors = 单位
+label-tool-bg-category = 工具:
+button-marker-tiles-clear-current = 清除当前
+button-marker-tiles-clear-all = 全部清除
+label-marker-layer-num-sides = 边数
+label-marker-alpha = 地块透明度
+label-marker-mirror-mode = 镜像模式
+label-marker-axis-angle = 轴向角度
+button-map-generator-generate = 生成
+button-map-generator-generate-random = 随机生成
+label-tiling-path-type-start = 起点类型
+label-tiling-path-type-inner = 中段类型
+label-tiling-path-type-end = 终点类型
+label-tiling-path-deviation = 偏移上限
+checkbox-tiling-path-allow-end-deviation = 允许终点偏移
+checkbox-tiling-path-closed-loops = 环形路径仅使用中段类型
+button-tiling-path-reverse = 反转路径
+button-tiling-path-reset = 放弃路径
+button-tiling-path-randomize = 重新随机
+button-tiling-path-paint = 绘制到地图
 
-button-map-editor-tab-container-select-tooltip = Selection
-button-map-editor-tab-container-tiles-tooltip = Tiles
-button-map-editor-tab-container-overlays-tooltip = Overlays
-button-map-editor-tab-container-actors-tooltip = Actors
-button-map-editor-tab-container-tools-tooltip = Tools
-button-map-editor-tab-container-history-tooltip = History
+button-map-editor-tab-container-select-tooltip = 选择
+button-map-editor-tab-container-tiles-tooltip = 地块
+button-map-editor-tab-container-overlays-tooltip = 覆盖层
+button-map-editor-tab-container-actors-tooltip = 单位
+button-map-editor-tab-container-tools-tooltip = 工具
+button-map-editor-tab-container-history-tooltip = 历史
 
 button-delete-area =
-    .label = Delete
-    .tooltip = Remove everything in the selected area
+    .label = 删除
+    .tooltip = 清除所选区域内的所有内容
 
 button-delete-actor =
-    .label = Delete
-    .tooltip = Remove the selected actor
+    .label = 删除
+    .tooltip = 移除选中的单位
 
 button-editor-world-root-options =
-    .label = Menu
-    .tooltip = Menu
+    .label = 菜单
+    .tooltip = 菜单
 
-button-editor-world-root-copy-tooltip = Copy the selected area
+button-editor-world-root-copy-tooltip = 复制所选区域
 
-button-editor-world-root-paste-tooltip = Paste the saved area
+button-editor-world-root-paste-tooltip = 粘贴已保存的区域
 
-button-editor-world-root-undo-tooltip = Undo last step
+button-editor-world-root-undo-tooltip = 撤销上一步
 
-button-editor-world-root-redo-tooltip = Redo last step
+button-editor-world-root-redo-tooltip = 重做下一步
 
-dropdownbutton-editor-world-root-overlay-button = Overlays
-button-select-categories-buttons-all = All
-button-select-categories-buttons-none = None
+dropdownbutton-editor-world-root-overlay-button = 覆盖层
+button-select-categories-buttons-all = 全选
+button-select-categories-buttons-none = 全不选
 
-label-tool-marker-tiles = Marker Tiles
-label-tool-tiling-path = Path Tiler
+label-tool-marker-tiles = 标记地块
+label-tool-tiling-path = 路径铺设
 
 ## gamesave-browser.yaml
-label-gamesave-browser-panel-load-title = Load game
-label-gamesave-browser-panel-save-title = Save Game
-button-gamesave-browser-panel-delete-all = Delete All
-button-gamesave-browser-panel-delete = Delete
-button-gamesave-browser-panel-rename = Rename
-button-gamesave-browser-panel-load = Load
-button-gamesave-browser-panel-save = Save
-label-gamesave-browser-panel-no-save-selected = Select a savegame to overwrite it or type a new savegame name
+label-gamesave-browser-panel-load-title = 读取存档
+label-gamesave-browser-panel-save-title = 保存游戏
+button-gamesave-browser-panel-delete-all = 全部删除
+button-gamesave-browser-panel-delete = 删除
+button-gamesave-browser-panel-rename = 重命名
+button-gamesave-browser-panel-load = 读取
+button-gamesave-browser-panel-save = 保存
+label-gamesave-browser-panel-no-save-selected = 选择一个存档以覆盖，或输入新的存档名
 
 ## load-game-browser.yaml
-label-load-game-browser-panel-title = Load Game
-label-load-game-browser-panel-choose-save = Choose Save
-label-load-game-browser-panel-incompatible-title = Incompatible Savegame
-label-load-game-browser-panel-incompatible-a = This savegame is not compatible
-label-load-game-browser-panel-incompatible-b = with this version of OpenRA
-label-load-game-browser-panel-human-player = Player
-button-load-game-browser-panel-load = Load
-tooltip-savegame-date-created = Date Created
-tooltip-savegame-map = Map
-tooltip-savegame-duration = Duration
-tooltip-savegame-players = Number of players
+label-load-game-browser-panel-title = 载入游戏
+label-load-game-browser-panel-choose-save = 选择存档
+label-load-game-browser-panel-incompatible-title = 存档不兼容
+label-load-game-browser-panel-incompatible-a = 该存档与当前
+label-load-game-browser-panel-incompatible-b = 版本的 OpenRA 不兼容
+label-load-game-browser-panel-human-player = 玩家
+button-load-game-browser-panel-load = 载入
+tooltip-savegame-date-created = 创建日期
+tooltip-savegame-map = 地图
+tooltip-savegame-duration = 时长
+tooltip-savegame-players = 玩家数量
 
 ## ingame-chat.yaml, ingame-infochat.yaml
 button-chat-chrome-mode =
-    .label = Team
-    .tooltip = Toggle chat mode
+    .label = 队伍
+    .tooltip = 切换聊天频道
 
 ## ingame-debug-hpf.yaml
-dropdownbutton-hpf-overlay-locomotor = Select Locomotor
-dropdownbutton-hpf-overlay-check = Select BlockedByActor
+dropdownbutton-hpf-overlay-locomotor = 选择移动方式
+dropdownbutton-hpf-overlay-check = 选择阻挡类型
 
 ## ingame-infoobjectives.yaml
-label-mission-objectives = Mission:
+label-mission-objectives = 任务:
 
 ## ingame-infoscripterror.yaml
-label-script-error-panel-desc-a = The map script has encountered a fatal error
-label-script-error-panel-desc-b = The details of the error have been saved to lua.log in the logs directory.
-label-script-error-panel-desc-c = Please send this file to the map author so that they can fix this issue.
+label-script-error-panel-desc-a = 地图脚本遇到了致命错误
+label-script-error-panel-desc-b = 错误详情已保存到日志目录下的 lua.log。
+label-script-error-panel-desc-c = 请将该文件发送给地图作者以便修复问题。
 
 ## ingame-infostats.yaml
-label-mission-objective = Mission:
-checkbox-stats-objective = Destroy all opposition!
-label-stats-player = Player
-label-stats-faction = Faction
-label-stats-score = Score
-label-stats-actions = Actions
+label-mission-objective = 任务:
+checkbox-stats-objective = 消灭所有敌军!
+label-stats-player = 玩家
+label-stats-faction = 阵营
+label-stats-score = 得分
+label-stats-actions = 操作数
 
 ## ingame-menu.yaml
-label-menu-buttons-title = Options
+label-menu-buttons-title = 选项
 
 ## lobby-kickdialogs.yaml
-label-kick-client-dialog-text-a = You may also apply a temporary ban, preventing
-label-kick-client-dialog-text-b = them from joining for the remainder of this game.
-checkbox-kick-client-dialog-prevent-rejoining = Temporarily Ban
-button-kick-client-dialog = Kick
-label-kick-spectators-dialog-title = Kick Spectators
-button-kick-spectators-dialog-ok = Ok
-label-force-start-dialog-title = Start Game?
-label-force-start-dialog-text-a = One or more players are not yet ready.
-label-force-start-dialog-text-b = Are you sure that you want to force start the game?
-label-kick-warning-a = One or more clients are missing the selected
-label-kick-warning-b = map, and will be kicked from the server.
-button-force-start-dialog-start = Start
+label-kick-client-dialog-text-a = 你也可以对其临时封禁,
+label-kick-client-dialog-text-b = 使其在本局结束前无法再加入。
+checkbox-kick-client-dialog-prevent-rejoining = 临时封禁
+button-kick-client-dialog = 踢出
+label-kick-spectators-dialog-title = 踢出观战者
+button-kick-spectators-dialog-ok = 确定
+label-force-start-dialog-title = 开始游戏?
+label-force-start-dialog-text-a = 还有一名或多名玩家未准备就绪。
+label-force-start-dialog-text-b = 确定要强制开始游戏吗?
+label-kick-warning-a = 有一名或多名客户端缺少所选
+label-kick-warning-b = 地图,他们将被踢出服务器。
+button-force-start-dialog-start = 开始
 
 ## lobby-mappreview.yaml
-label-map-incompatible-status-a = This map is not compatible
-label-map-incompatible-status-b = with this version of OpenRA
-label-map-validating-status = Validating...
-label-map-generating-status = Generating...
-button-map-download-available-install = Install Map
-button-map-preview-update = Update Map
-button-map-update-download-available-install = Install Map
-label-map-preview-searching = Searching OpenRA Resource Center...
-label-map-unavailable-a = This map was not found on the
-label-map-unavailable-b = OpenRA Resource Center
-label-map-generation-error-a = This map was generated with an
-label-map-generation-error-b = incompatible version
-label-map-preview-error = An error occurred during installation
-label-map-update-available-a = A new version of the map
-label-map-update-available-b = was found on your computer
+label-map-incompatible-status-a = 此地图不兼容
+label-map-incompatible-status-b = 当前版本的 OpenRA
+label-map-validating-status = 正在校验...
+label-map-generating-status = 正在生成...
+button-map-download-available-install = 安装地图
+button-map-preview-update = 更新地图
+button-map-update-download-available-install = 安装地图
+label-map-preview-searching = 正在搜索 OpenRA 资源中心...
+label-map-unavailable-a = 在 OpenRA 资源中心
+label-map-unavailable-b = 未找到该地图
+label-map-generation-error-a = 该地图由
+label-map-generation-error-b = 不兼容的版本生成
+label-map-preview-error = 安装过程中发生错误
+label-map-update-available-a = 在你的电脑上发现了
+label-map-update-available-b = 该地图的新版本
 
 ## lobby-music.yaml
-label-music-controls-volume = Volume:
+label-music-controls-volume = 音量:
 
 ## lobby-music.yaml, lobby.yaml, mainmenu.yaml
-label-music-title = Music
+label-music-title = 音乐
 
 ## lobby-music.yaml, musicplayer.yaml
-label-music-controls-length = Length
-checkbox-music-controls-shuffle = Shuffle
-checkbox-music-controls-loop = Loop
-label-container-title = Track
-label-no-music-title = Music Not Installed
-label-no-music-desc-a = The game music can be installed
-label-no-music-desc-b = from the "Manage Content" menu.
+label-music-controls-length = 时长
+checkbox-music-controls-shuffle = 随机播放
+checkbox-music-controls-loop = 循环播放
+label-container-title = 曲目
+label-no-music-title = 音乐未安装
+label-no-music-desc-a = 游戏音乐可以通过
+label-no-music-desc-b = “管理内容”菜单安装。
 
 ## ingame-observer.yaml
-button-replay-pause-tooltip = Pause
-button-replay-play-tooltip = Play
+button-replay-pause-tooltip = 暂停
+button-replay-play-tooltip = 播放
 
 button-replay-slow =
-    .tooltip = Slow speed
+    .tooltip = 慢速
     .label = 50%
 
 button-replay-regular =
-    .tooltip = Regular speed
+    .tooltip = 常速
     .label = 100%
 
 button-replay-fast =
-    .tooltip = Fast speed
+    .tooltip = 快速
     .label = 200%
 
 button-replay-maximum =
-    .tooltip = Maximum speed
-    .label = MAX
+    .tooltip = 最高速
+    .label = 最高
 
-label-basic-stats-player-header = Player
-label-basic-stats-cash-header = Cash
-label-basic-stats-power-header = Power
-label-basic-stats-kills-header = Kills
-label-basic-stats-deaths-header = Deaths
-label-basic-stats-assets-destroyed-header = Destroyed
-label-basic-stats-assets-lost-header = Lost
-label-basic-stats-experience-header = Score
-label-basic-stats-actions-min-header = APM
-label-economy-stats-player-header = Player
-label-economy-stats-cash-header = Cash
-label-economy-stats-income-header = Income
-label-economy-stats-assets-header = Assets
-label-economy-stats-earned-header = Earned
-label-economy-stats-spent-header = Spent
-label-production-stats-player-header = Player
-label-production-stats-header = Production
-label-support-powers-player-header = Player
-label-support-powers-header = Support Powers
-label-army-player-header = Player
-label-army-header = Army
-label-combat-stats-player-header = Player
-label-combat-stats-assets-destroyed-header = Destroyed
-label-combat-stats-assets-lost-header = Lost
-label-combat-stats-units-killed-header = U. Killed
-label-combat-stats-units-dead-header = U. Lost
-label-combat-stats-buildings-killed-header = B. Killed
-label-combat-stats-buildings-dead-header = B. Lost
-label-combat-stats-army-value-header = Army Value
-label-combat-stats-vision-header = Vision
+label-basic-stats-player-header = 玩家
+label-basic-stats-cash-header = 资金
+label-basic-stats-power-header = 电力
+label-basic-stats-kills-header = 击杀
+label-basic-stats-deaths-header = 阵亡
+label-basic-stats-assets-destroyed-header = 摧毁
+label-basic-stats-assets-lost-header = 损失
+label-basic-stats-experience-header = 得分
+label-basic-stats-actions-min-header = 每分钟操作数
+label-economy-stats-player-header = 玩家
+label-economy-stats-cash-header = 资金
+label-economy-stats-income-header = 收入
+label-economy-stats-assets-header = 资产
+label-economy-stats-earned-header = 总收入
+label-economy-stats-spent-header = 总支出
+label-production-stats-player-header = 玩家
+label-production-stats-header = 生产
+label-support-powers-player-header = 玩家
+label-support-powers-header = 支援技能
+label-army-player-header = 玩家
+label-army-header = 部队
+label-combat-stats-player-header = 玩家
+label-combat-stats-assets-destroyed-header = 摧毁
+label-combat-stats-assets-lost-header = 损失
+label-combat-stats-units-killed-header = 歼灭单位
+label-combat-stats-units-dead-header = 损失单位
+label-combat-stats-buildings-killed-header = 摧毁建筑
+label-combat-stats-buildings-dead-header = 损失建筑
+label-combat-stats-army-value-header = 部队价值
+label-combat-stats-vision-header = 视野
 
 ## ingame-observer.yaml, ingame-player.yaml
-label-mute-indicator = Audio Muted
-button-top-buttons-options-tooltip = Options
+label-mute-indicator = 音频已静音
+button-top-buttons-options-tooltip = 选项
 
 ## ingame-player.yaml
 supportpowers-support-powers-palette =
-    .ready = READY
-    .hold = ON HOLD
+    .ready = 就绪
+    .hold = 待命
 
 button-command-bar-attack-move =
-    .tooltip = Attack Move
+    .tooltip = 攻击移动
     .tooltipdesc =
-    Selected units will move to the desired location
-    and attack any enemies they encounter en route.
+    所选单位会前往指定位置,
+    并攻击途中遇到的任何敌人。
 
-    Hold <(Ctrl)> while targeting to order an Assault Move
-    that attacks any units or structures encountered en route.
+    按住 <(Ctrl)> 指定目标可下达突击移动命令,
+    攻击途中遇到的任何单位或建筑。
 
-    Left-click icon then right-click on target location.
+    左键点击图标,然后在目标位置右键点击。
 
 button-command-bar-guard =
-    .tooltip = Guard
+    .tooltip = 护卫
     .tooltipdesc =
-    Selected units will follow the targeted unit.
+    所选单位将跟随指定单位。
 
-    Left-click icon then right-click on target unit.
+    左键点击图标,然后在目标单位上右键点击。
 
 button-command-bar-scatter =
-    .tooltip = Scatter
+    .tooltip = 散开
     .tooltipdesc =
-    Selected units will stop their current activity
-    and move to a nearby location.
+    所选单位会中止当前行动,
+    并移动到附近位置。
 
-    Acts immediately on selected units.
+    对所选单位立即生效。
 
 button-command-bar-stop =
-    .tooltip = Stop
+    .tooltip = 停止
     .tooltipdesc =
-    Selected units will stop their current activity.
-    Selected buildings will reset their rally point.
+    所选单位会中止当前行动。
+    所选建筑会重置集结点。
 
-    Acts immediately on selected targets.
+    对所选目标立即生效。
 
 button-command-bar-queue-orders =
-    .tooltip = Waypoint Mode
+    .tooltip = 路径点模式
     .tooltipdesc =
-    Use Waypoint Mode to give multiple linking commands
-    to the selected units. Units will execute the commands
-    immediately upon receiving them.
+    使用路径点模式可向所选单位下达
+    多个连贯命令。单位会在接到命令后
+    立即执行。
 
-    Left-click icon then give commands in the game world.
-    Hold <(Shift)> to activate temporarily while commanding units.
+    左键点击图标,然后在地图上依次下达命令。
+    下达命令时按住 <(Shift)> 可临时启用。
 
 button-stance-bar-attackanything =
-    .tooltip = Attack Anything Stance
+    .tooltip = 主动攻击姿态
     .tooltipdesc =
-    Set the selected units to Attack Anything stance:
-     - Units will attack enemy units and structures on sight
-     - Units will pursue attackers across the battlefield
+    将所选单位设为主动攻击姿态:
+     - 单位会对视野内的敌方单位与建筑发起攻击
+     - 单位会追击战场上的攻击者
 
 button-stance-bar-defend =
-    .tooltip = Defend Stance
+    .tooltip = 防守姿态
     .tooltipdesc =
-    Set the selected units to Defend stance:
-     - Units will attack enemy units on sight
-     - Units will not move or pursue enemies
+    将所选单位设为防守姿态:
+     - 单位会对视野内的敌方单位发起攻击
+     - 单位不会移动或追击敌人
 
 button-stance-bar-returnfire =
-    .tooltip = Return Fire Stance
+    .tooltip = 还击姿态
     .tooltipdesc =
-    Set the selected units to Return Fire stance:
-     - Units will retaliate against enemies that attack them
-     - Units will not move or pursue enemies
+    将所选单位设为还击姿态:
+     - 单位会反击攻击自己的敌人
+     - 单位不会移动或追击敌人
 
 button-stance-bar-holdfire =
-    .tooltip = Hold Fire Stance
+    .tooltip = 停火姿态
     .tooltipdesc =
-    Set the selected units to Hold Fire stance:
-     - Units will not fire upon enemies
-     - Units will not move or pursue enemies
+    将所选单位设为停火姿态:
+     - 单位不会向敌人开火
+     - 单位不会移动或追击敌人
 
 productionpalette-sidebar-production-palette =
-    .ready = READY
-    .hold = ON HOLD
+    .ready = 就绪
+    .hold = 待命
 
-button-production-types-scroll-up-tooltip = Scroll up
-button-production-types-scroll-down-tooltip = Scroll down
+button-production-types-scroll-up-tooltip = 向上滚动
+button-production-types-scroll-down-tooltip = 向下滚动
 
 ## lobby-options.yaml
-label-lobby-options-bin-title = Map Options
+label-lobby-options-bin-title = 地图选项
 
 ## lobby-players.yaml
-label-lobby-players-name = Name
-label-lobby-players-color = Color
-label-lobby-players-faction = Faction
-label-lobby-players-team = Team
-label-lobby-players-handicap = Handicap
-label-lobby-players-spawn = Spawn
-label-lobby-players-ready = Ready
-dropdownbutton-lobby-players-handicap-tooltip = A handicap decreases the combat effectiveness of the player's forces
-button-lobby-players-join = Play in this slot
-label-lobby-players-spectator = Spectator
-checkbox-lobby-players-new-spectator-toggle = Allow Spectators?
-button-lobby-players-spectate = Spectate
+label-lobby-players-name = 名称
+label-lobby-players-color = 颜色
+label-lobby-players-faction = 阵营
+label-lobby-players-team = 队伍
+label-lobby-players-handicap = 让分
+label-lobby-players-spawn = 出生点
+label-lobby-players-ready = 准备
+dropdownbutton-lobby-players-handicap-tooltip = 让分会降低该玩家部队的作战效能
+button-lobby-players-join = 加入此位置
+label-lobby-players-spectator = 观战者
+checkbox-lobby-players-new-spectator-toggle = 允许观战?
+button-lobby-players-spectate = 观战
 
 ## lobby-servers.yaml
-image-lobby-servers-bin-password-protected-tooltip = Requires Password
-image-lobby-servers-bin-requires-authentication-tooltip = Requires OpenRA forum account
-dropdownbutton-lobby-servers-bin-filters = Filter Games
+image-lobby-servers-bin-password-protected-tooltip = 需要密码
+image-lobby-servers-bin-requires-authentication-tooltip = 需要 OpenRA 论坛账号
+dropdownbutton-lobby-servers-bin-filters = 筛选游戏
 
 ## lobby-servers.yaml, multiplayer-browser.yaml
-label-container-server = Server
-label-container-players = Players
-label-container-location = Location
-label-container-status = Status
-label-notice-container-outdated-version = You are running an outdated version of OpenRA. Download the latest version from www.openra.net
-label-notice-container-unknown-version = You are running an unrecognized version of OpenRA. Download the latest version from www.openra.net
-label-notice-container-playtest-available = A preview of the next OpenRA release is available for testing. Download the playtest from www.openra.net
+label-container-server = 服务器
+label-container-players = 玩家
+label-container-location = 位置
+label-container-status = 状态
+label-notice-container-outdated-version = 你使用的是旧版 OpenRA。请从 www.openra.net 下载最新版本
+label-notice-container-unknown-version = 你使用的是无法识别的 OpenRA 版本。请从 www.openra.net 下载最新版本
+label-notice-container-playtest-available = 下一版 OpenRA 的预览版可供测试。请从 www.openra.net 下载测试版
 
 ## lobby.yaml
-dropdownbutton-server-lobby-slots = Slot Admin
-button-server-lobby-reset-options = Reset Defaults
-button-skirmish-tabs-players-tab = Players
-button-skirmish-tabs-options-tab = Options
-button-multiplayer-tabs-players-tab = Players
-button-multiplayer-tabs-options-tab = Options
-button-multiplayer-tabs-servers-tab = Servers
-button-server-lobby-changemap = Change Map
+dropdownbutton-server-lobby-slots = 位置管理
+button-server-lobby-reset-options = 恢复默认
+button-skirmish-tabs-players-tab = 玩家
+button-skirmish-tabs-options-tab = 选项
+button-multiplayer-tabs-players-tab = 玩家
+button-multiplayer-tabs-options-tab = 选项
+button-multiplayer-tabs-servers-tab = 服务器
+button-server-lobby-changemap = 更换地图
 
 button-lobbychat-chat-mode =
-    .label = Team
-    .tooltip = Toggle chat mode
+    .label = 队伍
+    .tooltip = 切换聊天频道
 
-button-server-lobby-start-game = Start Game
-button-server-lobby-disconnect = Leave Game
+button-server-lobby-start-game = 开始游戏
+button-server-lobby-disconnect = 离开游戏
 
 ## mainmenu-prompts.yaml
-label-mainmenu-introduction-prompt-title = Establishing Battlefield Control
-label-mainmenu-introduction-prompt-desc-a = Welcome back Commander! Initialize combat parameters using the options below.
-label-mainmenu-introduction-prompt-desc-b = Additional options can be configured later from the Settings menu.
-label-mainmenu-system-info-prompt-title = Establishing Battlefield Control
-label-mainmenu-system-info-prompt-text-a = We would like to collect some system details that will help us optimize OpenRA.
-label-mainmenu-system-info-prompt-text-b = With your permission, the following anonymous data will be sent each game launch:
-checkbox-mainmenu-system-info-prompt-sysinfo = Send System Information
+label-mainmenu-introduction-prompt-title = 建立战场控制
+label-mainmenu-introduction-prompt-desc-a = 欢迎回来,指挥官!请使用下面的选项初始化作战参数。
+label-mainmenu-introduction-prompt-desc-b = 其他选项可以稍后在设置菜单中配置。
+label-mainmenu-system-info-prompt-title = 建立战场控制
+label-mainmenu-system-info-prompt-text-a = 我们希望收集一些系统信息,用于优化 OpenRA。
+label-mainmenu-system-info-prompt-text-b = 经你同意后,每次启动游戏都会发送以下匿名数据:
+checkbox-mainmenu-system-info-prompt-sysinfo = 发送系统信息
 
 ## mainmenu-prompts.yaml, settings-display.yaml, settings-gameplay.yaml
-label-profile-section-header = Profile
-label-player-container = Player Name:
-label-playercolor-container-color = Preferred Color:
-label-display-section-header = Display
-label-battlefield-camera-dropdown = Battlefield Camera:
-label-ui-scale-dropdown = UI Scale:
-checkbox-cursordouble-container = Increase Cursor Size
+label-profile-section-header = 个人资料
+label-player-container = 玩家名称:
+label-playercolor-container-color = 常用颜色:
+label-display-section-header = 显示
+label-battlefield-camera-dropdown = 战场镜头:
+label-ui-scale-dropdown = 界面缩放:
+checkbox-cursordouble-container = 放大光标
 
 ## mainmenu-prompts.yaml, settings-input.yaml
-label-input-section-header = Input
-label-mouse-control-container = Control Scheme:
-label-mouse-control-desc-classic-selection = - Select units using the <Left> mouse button
-label-mouse-control-desc-classic-commands = - Command units using the <Left> mouse button
-label-mouse-control-desc-classic-orders = - Confirm orders using the <Left> mouse button
-label-mouse-control-desc-classic-buildings = - Place structures using the <Left> mouse button
-label-mouse-control-desc-classic-support = - Target support powers using the <Left> mouse button
-label-mouse-control-desc-classic-zoom = - Zoom the battlefield using the <Scroll Wheel>
-label-mouse-control-desc-classic-zoom-modifier = - Zoom the battlefield using <MODIFIER + Scroll Wheel>
-label-mouse-control-desc-classic-scroll-right = - Pan the battlefield using the <Right> mouse button
-label-mouse-control-desc-classic-scroll-middle = - Pan the battlefield using the <Middle> mouse button
-label-mouse-control-desc-classic-edgescroll = or by moving the cursor to the edge of the screen
-label-mouse-control-desc-otherrts-selection = - Select units using the <Left> mouse button
-label-mouse-control-desc-otherrts-commands = - Command units using the <Right> mouse button
-label-mouse-control-desc-otherrts-orders = - Confirm orders using the <Left> mouse button
-label-mouse-control-desc-otherrts-buildings = - Place structures using the <Left> mouse button
-label-mouse-control-desc-otherrts-support = - Target support powers using the <Left> mouse button
-label-mouse-control-desc-otherrts-zoom = - Zoom the battlefield using the <Scroll Wheel>
-label-mouse-control-desc-otherrts-zoom-modifier = - Zoom the battlefield using <MODIFIER + Scroll Wheel>
-label-mouse-control-desc-otherrts-scroll-right = - Pan the battlefield using the <Right> mouse button
-label-mouse-control-desc-otherrts-scroll-middle = - Pan the battlefield using the <Middle> mouse button
-label-mouse-control-desc-otherrts-edgescroll = or by moving the cursor to the edge of the screen
-label-mouse-control-desc-modern-selection = - Select units using the <Left> mouse button
-label-mouse-control-desc-modern-commands = - Command units using the <Right> mouse button
-label-mouse-control-desc-modern-orders = - Confirm orders using the <Right> mouse button
-label-mouse-control-desc-modern-buildings = - Place structures using the <Left> mouse button
-label-mouse-control-desc-modern-support = - Target support powers using the <Left> mouse button
-label-mouse-control-desc-modern-zoom = - Zoom the battlefield using the <Scroll Wheel>
-label-mouse-control-desc-modern-zoom-modifier = - Zoom the battlefield using <MODIFIER + Scroll Wheel>
-label-mouse-control-desc-modern-scroll-right = - Pan the battlefield using the <Right> mouse button
-label-mouse-control-desc-modern-scroll-middle = - Pan the battlefield using the <Middle> mouse button
-label-mouse-control-desc-modern-edgescroll = or by moving the cursor to the edge of the screen
-checkbox-edgescroll-container = Screen Edge Panning
+label-input-section-header = 操作
+label-mouse-control-container = 操作方案:
+label-mouse-control-desc-classic-selection = - 使用<鼠标左键>选择单位
+label-mouse-control-desc-classic-commands = - 使用<鼠标左键>指挥单位
+label-mouse-control-desc-classic-orders = - 使用<鼠标左键>确认命令
+label-mouse-control-desc-classic-buildings = - 使用<鼠标左键>放置建筑
+label-mouse-control-desc-classic-support = - 使用<鼠标左键>指定支援技能
+label-mouse-control-desc-classic-zoom = - 使用<滚轮>缩放战场
+label-mouse-control-desc-classic-zoom-modifier = - 使用<修饰键 + 滚轮>缩放战场
+label-mouse-control-desc-classic-scroll-right = - 使用<鼠标右键>平移战场
+label-mouse-control-desc-classic-scroll-middle = - 使用<鼠标中键>平移战场
+label-mouse-control-desc-classic-edgescroll = 或将光标移动到屏幕边缘
+label-mouse-control-desc-otherrts-selection = - 使用<鼠标左键>选择单位
+label-mouse-control-desc-otherrts-commands = - 使用<鼠标右键>指挥单位
+label-mouse-control-desc-otherrts-orders = - 使用<鼠标左键>确认命令
+label-mouse-control-desc-otherrts-buildings = - 使用<鼠标左键>放置建筑
+label-mouse-control-desc-otherrts-support = - 使用<鼠标左键>指定支援技能
+label-mouse-control-desc-otherrts-zoom = - 使用<滚轮>缩放战场
+label-mouse-control-desc-otherrts-zoom-modifier = - 使用<修饰键 + 滚轮>缩放战场
+label-mouse-control-desc-otherrts-scroll-right = - 使用<鼠标右键>平移战场
+label-mouse-control-desc-otherrts-scroll-middle = - 使用<鼠标中键>平移战场
+label-mouse-control-desc-otherrts-edgescroll = 或将光标移动到屏幕边缘
+label-mouse-control-desc-modern-selection = - 使用<鼠标左键>选择单位
+label-mouse-control-desc-modern-commands = - 使用<鼠标右键>指挥单位
+label-mouse-control-desc-modern-orders = - 使用<鼠标右键>确认命令
+label-mouse-control-desc-modern-buildings = - 使用<鼠标左键>放置建筑
+label-mouse-control-desc-modern-support = - 使用<鼠标左键>指定支援技能
+label-mouse-control-desc-modern-zoom = - 使用<滚轮>缩放战场
+label-mouse-control-desc-modern-zoom-modifier = - 使用<修饰键 + 滚轮>缩放战场
+label-mouse-control-desc-modern-scroll-right = - 使用<鼠标右键>平移战场
+label-mouse-control-desc-modern-scroll-middle = - 使用<鼠标中键>平移战场
+label-mouse-control-desc-modern-edgescroll = 或将光标移动到屏幕边缘
+checkbox-edgescroll-container = 屏幕边缘平移
 
 ## mainmenu.yaml
 label-main-menu-title = OpenRA
-label-singleplayer-title = Singleplayer
-button-extras-title = Extras
-button-main-menu-content = Manage Content
-button-singleplayer-menu-skirmish = Skirmish
-button-singleplayer-menu-load = Load
-button-extras-menu-replays = Replays
-label-map-editor-title = Map Editor
-button-extras-menu-assetbrowser = Asset Browser
-button-map-editor-new-map = New Map
-button-map-editor-load-map = Load Map
-dropdownbutton-news-bg-button = Battlefield News
-label-update-notice-a = You are running an outdated version of OpenRA.
-label-update-notice-b = Download the latest version from www.openra.net
+label-singleplayer-title = 单人游戏
+button-extras-title = 附加内容
+button-main-menu-content = 管理内容
+button-singleplayer-menu-skirmish = 遭遇战
+button-singleplayer-menu-load = 读取存档
+button-extras-menu-replays = 录像
+label-map-editor-title = 地图编辑器
+button-extras-menu-assetbrowser = 资源浏览器
+button-map-editor-new-map = 新建地图
+button-map-editor-load-map = 载入地图
+dropdownbutton-news-bg-button = 战场快讯
+label-update-notice-a = 你使用的是旧版 OpenRA。
+label-update-notice-b = 请从 www.openra.net 下载最新版本
 
 ## mainmenu.yaml, missionbrowser.yaml
-label-missions-title = Missions
+label-missions-title = 战役任务
 
 ## mainmenu.yaml, multiplayer-browser.yaml
-label-multiplayer-title = Multiplayer
+label-multiplayer-title = 多人游戏
 
 ## mainmenu.yaml, settings.yaml
-button-settings-title = Settings
+button-settings-title = 设置
 
 ## map-chooser.yaml
-label-mapchooser-panel-title = Choose Map
-label-filter-order-controls-desc = Filter:
-label-filter-order-controls-desc-joiner = in
-label-filter-order-controls-orderby = Order by:
-button-mapchooser-panel-randommap = Random Map
-button-mapchooser-panel-delete-map = Delete Map
-button-mapchooser-panel-delete-all-maps = Delete All Maps
-button-mapchooser-panel-ok = Ok
+label-mapchooser-panel-title = 选择地图
+label-filter-order-controls-desc = 筛选:
+label-filter-order-controls-desc-joiner = 于
+label-filter-order-controls-orderby = 排序方式:
+button-mapchooser-panel-randommap = 随机地图
+button-mapchooser-panel-delete-map = 删除地图
+button-mapchooser-panel-delete-all-maps = 删除全部地图
+button-mapchooser-panel-ok = 确定
 
-label-mapchooser-random-map-title = Random Map
-label-mapchooser-random-map-generating = Generating...
-label-mapchooser-random-map-error = Map Generation Failed
-button-mapchooser-random-map-generate = Generate
-label-mapchooser-random-map-tileset = Environment:
-label-mapchooser-random-map-size = Map Size:
-label-mapchooser-random-map-preview-visibility = Preview Visibility:
-label-mapchooser-random-map-preview-visibility-all = Visible To Everyone
-label-mapchooser-random-map-preview-visibility-mapchooser = Map Chooser Only
-label-mapchooser-random-map-preview-visibility-none = Hidden
-label-mapchooser-random-map-error-desc = Adjust the settings or try again.
+label-mapchooser-random-map-title = 随机地图
+label-mapchooser-random-map-generating = 正在生成...
+label-mapchooser-random-map-error = 地图生成失败
+button-mapchooser-random-map-generate = 生成
+label-mapchooser-random-map-tileset = 地形环境:
+label-mapchooser-random-map-size = 地图尺寸:
+label-mapchooser-random-map-preview-visibility = 预览可见性：
+label-mapchooser-random-map-preview-visibility-all = 所有人可见
+label-mapchooser-random-map-preview-visibility-mapchooser = 仅地图选择器可见
+label-mapchooser-random-map-preview-visibility-none = 隐藏
+label-mapchooser-random-map-error-desc = 请调整设置后重试。
 
 ## missionbrowser.yaml
-button-missionbrowser-panel-start-briefing-video = Watch Briefing
-button-missionbrowser-panel-stop-briefing-video = Stop Briefing
-button-missionbrowser-panel-start-info-video = Watch Info Video
-button-missionbrowser-panel-stop-info-video = Stop Info Video
-button-missionbrowser-panel-play = Play
-button-missionbrowser-panel-mission-info = Mission Info
-button-missionbrowser-panel-mission-options = Options
+button-missionbrowser-panel-start-briefing-video = 观看简报
+button-missionbrowser-panel-stop-briefing-video = 停止简报
+button-missionbrowser-panel-start-info-video = 观看情报视频
+button-missionbrowser-panel-stop-info-video = 停止情报视频
+button-missionbrowser-panel-play = 开始
+button-missionbrowser-panel-mission-info = 任务信息
+button-missionbrowser-panel-mission-options = 选项
 dropdown-missionbrowser-difficulty =
-    .label = Difficulty
-    .description = The difficulty of the mission
+    .label = 难度
+    .description = 任务的难度
 
-dropdown-missionbrowser-gamespeed = Speed:
-label-missionbrowser-normal-difficulty = Normal
+dropdown-missionbrowser-gamespeed = 速度:
+label-missionbrowser-normal-difficulty = 普通
 
 ## multiplayer-browser.yaml
-image-multiplayer-panel-password-protected-tooltip = Requires Password
-image-multiplayer-panel-requires-authentication-tooltip = Requires OpenRA forum account
-button-selected-server-join = Join
-dropdownbutton-multiplayer-panel-filters = Filter Games
-button-multiplayer-panel-directconnect = Direct IP
-button-multiplayer-panel-create = Create
+image-multiplayer-panel-password-protected-tooltip = 需要密码
+image-multiplayer-panel-requires-authentication-tooltip = 需要 OpenRA 论坛账号
+button-selected-server-join = 加入
+dropdownbutton-multiplayer-panel-filters = 筛选游戏
+button-multiplayer-panel-directconnect = 直连 IP
+button-multiplayer-panel-create = 创建
 
 ## multiplayer-browserpanels.yaml
-checkbox-multiplayer-filter-panel-waiting-for-players = Waiting
-checkbox-multiplayer-filter-panel-empty = Empty
-checkbox-multiplayer-filter-panel-password-protected = Protected
-checkbox-multiplayer-filter-panel-already-started = Started
-checkbox-multiplayer-filter-panel-incompatible-version = Incompatible
+checkbox-multiplayer-filter-panel-waiting-for-players = 等待中
+checkbox-multiplayer-filter-panel-empty = 空闲
+checkbox-multiplayer-filter-panel-password-protected = 有密码
+checkbox-multiplayer-filter-panel-already-started = 已开始
+checkbox-multiplayer-filter-panel-incompatible-version = 版本不符
 
 ## multiplayer-createserver.yaml
-label-multiplayer-createserver-panel-title = Create Server
-label-multiplayer-createserver-panel-server-name = Server Name:
-label-multiplayer-createserver-panel-password = Password:
-label-multiplayer-createserver-panel-after-password = (optional)
-label-multiplayer-createserver-panel-listen-port = Port:
-checkbox-multiplayer-createserver-panel-advertise = Advertise Online
-label-notices-lan-advertising = - Game will be advertised to the Local Area Network only.
-label-notices-lan-firewall = - You must manually configure your firewall to allow connections.
-label-notices-lan-portforward-a = - Players can connect using Direct IP from the Internet if you
-label-notices-lan-portforward-b = manually configure port forwarding on your router.
-label-notices-no-upnp-advertising = - Game will be advertised to the Local Area Network and Internet.
-label-notices-no-upnp-firewall = - You must manually configure your firewall to allow connections.
-label-notices-no-upnp-portforward-a = - You must manually configure your router to allow and forward
-label-notices-no-upnp-portforward-b = connections to your local IP and Port.
-label-notices-no-upnp-settings-a = - You can enable UPnP/NAT-PMP (if supported by your router)
-label-notices-no-upnp-settings-b = in the Advanced tab of the settings menu.
-label-notices-upnp-advertising = - Game will be advertised to the Local Area Network and Internet.
-label-notices-upnp-firewall = - You must manually configure your firewall to allow connections.
-label-notices-upnp-portforward-a = - Game will automatically configure port forwarding.
-label-notices-upnp-settings-a = - You can disable UPnP/NAT-PMP in the settings menu.
-button-multiplayer-createserver-panel-change-map = Change Map
-button-multiplayer-createserver-panel-create = Create
+label-multiplayer-createserver-panel-title = 创建服务器
+label-multiplayer-createserver-panel-server-name = 服务器名称:
+label-multiplayer-createserver-panel-password = 密码:
+label-multiplayer-createserver-panel-after-password = (可选)
+label-multiplayer-createserver-panel-listen-port = 端口:
+checkbox-multiplayer-createserver-panel-advertise = 在线发布
+label-notices-lan-advertising = - 游戏只会在局域网内发布。
+label-notices-lan-firewall = - 你必须手动配置防火墙以允许连接。
+label-notices-lan-portforward-a = - 如果你在路由器上手动配置端口转发,
+label-notices-lan-portforward-b = 互联网玩家可通过直连 IP 加入。
+label-notices-no-upnp-advertising = - 游戏会在局域网和互联网上发布。
+label-notices-no-upnp-firewall = - 你必须手动配置防火墙以允许连接。
+label-notices-no-upnp-portforward-a = - 你必须手动配置路由器,允许并转发
+label-notices-no-upnp-portforward-b = 到本机 IP 与端口的连接。
+label-notices-no-upnp-settings-a = - 你可以(在路由器支持的情况下)启用 UPnP/NAT-PMP,
+label-notices-no-upnp-settings-b = 位于设置菜单的高级选项卡中。
+label-notices-upnp-advertising = - 游戏会在局域网和互联网上发布。
+label-notices-upnp-firewall = - 你必须手动配置防火墙以允许连接。
+label-notices-upnp-portforward-a = - 端口转发将自动配置。
+label-notices-upnp-settings-a = - 你可以在设置菜单中关闭 UPnP/NAT-PMP。
+button-multiplayer-createserver-panel-change-map = 更换地图
+button-multiplayer-createserver-panel-create = 创建
 
 ## multiplayer-directconnect.yaml
-label-directconnect-panel-title = Connect to Server
-label-directconnect-panel-address = Server Address:
+label-directconnect-panel-title = 连接服务器
+label-directconnect-panel-address = 服务器地址:
 label-directconnect-panel-port = :
-button-directconnect-panel-join = Join
+button-directconnect-panel-join = 加入
 
 ## playerprofile.yaml
-label-profile-link-desc-a = Link to a forum account to identify
-label-profile-link-desc-b = yourself to other players, join private
-label-profile-link-desc-c = servers, and display badges.
-button-profile-link = Link to an OpenRA forum account
-button-profile-unlink = Unlink
-label-checking-fingerprint-desc-a = Querying account details from
-label-checking-fingerprint-desc-b = the OpenRA forum...
-label-connection-error-desc-a = Failed to connect to the OpenRA forum.
-label-connection-error-desc-b = Please check your internet connection.
+label-profile-link-desc-a = 关联论坛账号，向其他玩家
+label-profile-link-desc-b = 表明身份、加入私有服务器，
+label-profile-link-desc-c = 并显示徽章。
+button-profile-link = 关联 OpenRA 论坛账号
+button-profile-unlink = 解除关联
+label-checking-fingerprint-desc-a = 正在从 OpenRA 论坛
+label-checking-fingerprint-desc-b = 查询账号信息...
+label-connection-error-desc-a = 连接 OpenRA 论坛失败。
+label-connection-error-desc-b = 请检查你的网络连接。
 
 ## replaybrowser.yaml
-label-replaybrowser-panel-title = Replay Viewer
-label-filters-title = Filter
-label-filters-flt-name-desc = Name:
-label-filters-flt-gametype-desc = Type:
-dropdownbutton-filters-any = Any
-label-filters-flt-date-desc = Date:
-label-filters-flt-duration-desc = Duration:
-label-filters-flt-mapname-desc = Map:
-label-filters-flt-player-desc = Player:
-dropdownbutton-filters-flt-player = Anyone
-label-filters-flt-outcome-desc = Outcome:
-label-filters-flt-faction-desc = Faction:
-button-filters-flt-reset = Reset Filters
-label-management-manage-title = Manage
-button-management-mng-rensel = Rename
-button-management-mng-delsel = Delete
-button-management-mng-delall = Delete All
-checkbox-load-game-filters = Filters
-label-replay-list-container-replaybrowser-title = Choose Replay
-button-replaybrowser-panel-watch = Watch
+label-replaybrowser-panel-title = 录像播放器
+label-filters-title = 筛选
+label-filters-flt-name-desc = 名称：
+label-filters-flt-gametype-desc = 类型:
+dropdownbutton-filters-any = 不限
+label-filters-flt-date-desc = 日期:
+label-filters-flt-duration-desc = 时长:
+label-filters-flt-mapname-desc = 地图:
+label-filters-flt-player-desc = 玩家:
+dropdownbutton-filters-flt-player = 任何人
+label-filters-flt-outcome-desc = 结果:
+label-filters-flt-faction-desc = 阵营:
+button-filters-flt-reset = 重置筛选
+label-management-manage-title = 管理
+button-management-mng-rensel = 重命名
+button-management-mng-delsel = 删除
+button-management-mng-delall = 全部删除
+checkbox-load-game-filters = 筛选器
+label-replay-list-container-replaybrowser-title = 选择录像
+button-replaybrowser-panel-watch = 观看
 
 ## settings-advanced.yaml
-label-network-section-header = Advanced
-checkbox-nat-discovery-container = Enable UPnP/NAT-PMP Discovery
-checkbox-fetch-news-container = Fetch Community News
-checkbox-perfgraph-container = Show Performance Graph
-checkbox-check-version-container = Check for Updates
-checkbox-perftext-container = Show Performance Text
-checkbox-sendsysinfo-container = Send System Information
-label-sendsysinfo-checkbox-container-desc = Your Operating System, OpenGL and .NET runtime versions, and language settings will be sent along with an anonymous ID to help prioritize future development.
-checkbox-enable-discord-service-container = Enable Discord Rich Presence
-label-debug-section-header = Developer
-label-debug-hidden-container-a = Additional developer-specific options can be enabled via the
-label-debug-hidden-container-b = Debug.DisplayDeveloperSettings setting or launch flag
-checkbox-botdebug-container = Show Bot Debug Messages
-checkbox-checkbotsync-container = Check Sync around BotModule Code
-checkbox-luadebug-container = Show Map Debug Messages
-checkbox-checkunsynced-container = Check Sync around Unsynced Code
-checkbox-replay-commands-container = Enable Debug Commands in Replays
-checkbox-perflogging-container = Enable Tick Performance Logging
+label-network-section-header = 高级
+checkbox-nat-discovery-container = 启用 UPnP/NAT-PMP 发现
+checkbox-fetch-news-container = 获取社区新闻
+checkbox-perfgraph-container = 显示性能图表
+checkbox-check-version-container = 检查更新
+checkbox-perftext-container = 显示性能文字
+checkbox-sendsysinfo-container = 发送系统信息
+label-sendsysinfo-checkbox-container-desc = 你的操作系统、OpenGL 与 .NET 运行时版本,以及语言设置将连同匿名 ID 一起发送,用于协助确定后续开发优先级。
+checkbox-enable-discord-service-container = 启用 Discord 游戏状态显示
+label-debug-section-header = 开发者
+label-debug-hidden-container-a = 更多开发者专用选项可通过
+label-debug-hidden-container-b = Debug.DisplayDeveloperSettings 设置项或启动参数启用
+checkbox-botdebug-container = 显示电脑玩家调试信息
+checkbox-checkbotsync-container = 检查 BotModule 代码的同步
+checkbox-luadebug-container = 显示地图调试信息
+checkbox-checkunsynced-container = 检查非同步代码的同步
+checkbox-replay-commands-container = 在录像中启用调试命令
+checkbox-perflogging-container = 启用帧性能记录
 
 ## settings-audio.yaml
-label-audio-section-header = Audio
-label-no-audio-device-container = Audio controls require an active sound device
-checkbox-cash-ticks-container = Cash Ticks
-checkbox-mute-sound-container = Mute Sound
-label-sound-volume-container = Sound Volume:
+label-audio-section-header = 音频
+label-no-audio-device-container = 音频控制需要可用的声音设备
+checkbox-cash-ticks-container = 资金结算音效
+checkbox-mute-sound-container = 静音
+label-sound-volume-container = 音效音量:
 
 checkbox-mute-background-music-container =
-    .label = Mute Menu Music
-    .tooltip = Mute background music when no specific track is playing
+    .label = 静音菜单音乐
+    .tooltip = 在没有指定曲目播放时静音背景音乐
 
-label-music-title-volume-container = Music Volume:
-label-audio-device-container = Audio Device:
-label-video-volume-container = Video Volume:
-label-restart-required-container-audio-desc = Device changes will be applied after the game is restarted
+label-music-title-volume-container = 音乐音量:
+label-audio-device-container = 音频设备:
+label-video-volume-container = 视频音量:
+label-restart-required-container-audio-desc = 设备更改将在游戏重启后生效
 
 ## settings-gameplay.yaml
-label-gameplay-section-header = Gameplay
-label-auto-save-interval = Auto-save frequency:
-label-auto-save-max-file-number = Auto-save limit:
-checkbox-hide-replay-chat-container = Hide Chat in Replays
+label-gameplay-section-header = 游戏性
+label-auto-save-interval = 自动保存频率:
+label-auto-save-max-file-number = 自动保存上限:
+checkbox-hide-replay-chat-container = 在录像中隐藏聊天
 
-label-forum-profile-section-header = OpenRA Forum Account
-label-forum-profile-description = Link a forum account to identify yourself to other players, join private servers, and display badges.
-label-forum-profile-checking-fingerprint = Querying account details from the OpenRA forum...
-label-forum-profile-connection-error = Failed to connect to the OpenRA forum.
+label-forum-profile-section-header = OpenRA 论坛账号
+label-forum-profile-description = 关联论坛账号，向其他玩家表明身份、加入私有服务器并显示徽章。
+label-forum-profile-checking-fingerprint = 正在从 OpenRA 论坛查询账号信息……
+label-forum-profile-connection-error = 无法连接到 OpenRA 论坛。
 
 label-forum-profile-result-unlinked =
-   Your password is used to add an authentication key
-   to your OpenRA forum account. It will not be saved.
+    密码仅用于向你的 OpenRA 论坛账号
+    添加认证密钥，不会被保存。
 label-forum-profile-result-linked =
-   Authentication keys can be managed and revoked
-   from your User Control Panel on the OpenRA forum.
+    认证密钥可在 OpenRA 论坛的
+    用户控制面板中管理与吊销。
 label-forum-profile-result-auth-failure =
-   Authentication failed. Please check your username
-   and password and try again.
+    认证失败。请检查用户名
+    和密码后重试。
 label-forum-profile-result-login-attempts =
-   You have exceeded the allowed number of login
-   attempts. Please try again later.
-label-forum-profile-result-banned = You have been banned from the OpenRA forum.
-label-forum-profile-result-connection-failed = Failed to connect to the OpenRA forum.
-label-forum-profile-result-error = An error has occurred. Please try again.
+    登录尝试次数已超出上限，
+    请稍后再试。
+label-forum-profile-result-banned = 你已被 OpenRA 论坛封禁。
+label-forum-profile-result-connection-failed = 无法连接到 OpenRA 论坛。
+label-forum-profile-result-error = 发生错误，请重试。
 
-label-forum-profile-username = Username:
-label-forum-profile-password = Password:
-button-forum-profile-link = Link Account
-button-forum-profile-unlink = Unlink Account
-button-forum-profile-retry = Retry
-button-forum-visit-forum = Visit Forum
+label-forum-profile-username = 用户名：
+label-forum-profile-password = 密码：
+button-forum-profile-link = 关联账号
+button-forum-profile-unlink = 解除关联账号
+button-forum-profile-retry = 重试
+button-forum-visit-forum = 访问论坛
 
 ## settings-display.yaml
-label-target-lines-dropdown-container = Target Lines:
-label-status-bar-dropdown-container-bars = Status Bars:
+label-target-lines-dropdown-container = 攻击指示线:
+label-status-bar-dropdown-container-bars = 状态条:
 
 checkbox-player-stance-colors-container =
-    .label = Player Relationship Colors
-    .tooltip = Change player colors based on relationship (own, enemy, ally, neutral)
+    .label = 玩家关系配色
+    .tooltip = 根据关系(己方、敌方、友方、中立)改变玩家颜色
 
 checkbox-ui-feedback-container =
-    .label = Show UI Feedback Notifications
-    .tooltip = Show transient text notifications for UI events
+    .label = 显示界面反馈提示
+    .tooltip = 为界面事件显示浮动文字提示
 
 checkbox-transients-container =
-    .label = Show Game Event Notifications
-    .tooltip = Show transient text notifications for game events
+    .label = 显示游戏事件提示
+    .tooltip = 为游戏事件显示浮动文字提示
 
-checkbox-pause-shellmap-container = Pause Menu Background
-label-video-section-header = Video
-label-video-mode-dropdown-container = Video Mode:
-dropdownbutton-video-mode-dropdown-container = Windowed
-label-window-resolution-container-size = Window Size:
+checkbox-pause-shellmap-container = 暂停菜单背景动画
+label-video-section-header = 视频
+label-video-mode-dropdown-container = 显示模式:
+dropdownbutton-video-mode-dropdown-container = 窗口化
+label-window-resolution-container-size = 窗口尺寸:
 label-window-resolution-container-x = x
-label-resolution-preset = Presets:
-dropdownbutton-resolution-select-preset = Select a preset
-label-display-selection-container = Select Display:
-dropdownbutton-display-selection-container-dropdown = Standard
-checkbox-vsync-container = Enable VSync
-checkbox-frame-limit-gamespeed-container = Limit framerate to game tick rate
-label-gl-profile-dropdown-container = OpenGL Profile:
-label-restart-required-container-video-desc = Display and OpenGL changes require restart
+label-resolution-preset = 预设：
+dropdownbutton-resolution-select-preset = 选择预设
+label-display-selection-container = 选择显示器:
+dropdownbutton-display-selection-container-dropdown = 标准
+checkbox-vsync-container = 启用垂直同步
+checkbox-frame-limit-gamespeed-container = 将帧率限制为游戏逻辑帧率
+label-gl-profile-dropdown-container = OpenGL 版本:
+label-restart-required-container-video-desc = 显示与 OpenGL 更改需要重启游戏
 
 ## settings-hotkeys.yaml
-hotkey-group-game-commands = Game Commands
-hotkey-group-viewport-commands = Viewport Commands
-hotkey-group-observer-replay-commands = Observer / Replay Commands
-hotkey-group-unit-commands = Unit Commands
-hotkey-group-unit-stance-commands = Unit Stance Commands
-hotkey-group-production-commands = Production Commands
-hotkey-group-support-power-commands = Support Power Commands
-hotkey-group-music-commands = Music Commands
-hotkey-group-chat-commands = Chat Commands
-hotkey-group-control-groups = Control Groups
-hotkey-group-editor-commands = Editor Commands
-label-hotkeys-panel-filter-input = Filter by name:
-label-hotkeys-panel-context-dropdown = Context:
-label-hotkey-empty-list-message = No hotkeys match the filter criteria.
-label-notices-readonly-notice = This hotkey cannot be modified
-button-hotkey-remap-dialog-override = Override
+hotkey-group-game-commands = 游戏命令
+hotkey-group-viewport-commands = 视角命令
+hotkey-group-observer-replay-commands = 观战 / 录像命令
+hotkey-group-unit-commands = 单位命令
+hotkey-group-unit-stance-commands = 单位姿态命令
+hotkey-group-production-commands = 生产命令
+hotkey-group-support-power-commands = 支援技能命令
+hotkey-group-music-commands = 音乐命令
+hotkey-group-chat-commands = 聊天命令
+hotkey-group-control-groups = 编队
+hotkey-group-editor-commands = 编辑器命令
+label-hotkeys-panel-filter-input = 按名称筛选:
+label-hotkeys-panel-context-dropdown = 范围:
+label-hotkey-empty-list-message = 没有符合筛选条件的快捷键。
+label-notices-readonly-notice = 此快捷键无法修改
+button-hotkey-remap-dialog-override = 覆盖
 
 button-hotkey-remap-dialog-clear =
-    .label = Clear
-    .tooltip = Unbind the hotkey
+    .label = 清除
+    .tooltip = 解除该快捷键绑定
 
 button-hotkey-remap-dialog-reset =
-    .label = Reset
-    .tooltip = Reset to default
+    .label = 重置
+    .tooltip = 恢复默认值
 
 ## settings-input.yaml
-label-zoom-modifier-container = Zoom Modifier:
-checkbox-alternate-scroll-container = Alternate Mouse Panning
-checkbox-lockmouse-container = Lock Mouse to Window
-label-mouse-scroll-type-container = Pan Behaviour:
-label-scrollspeed-slider-container-scroll-speed = Pan Speed:
-label-zoomspeed-slider-container-zoom-speed = Zoom Speed:
-label-ui-scrollspeed-slider-container-scroll-speed = UI Scroll Speed:
+label-zoom-modifier-container = 缩放修饰键:
+checkbox-alternate-scroll-container = 反向鼠标平移
+checkbox-lockmouse-container = 将鼠标锁定在窗口内
+label-mouse-scroll-type-container = 平移方式:
+label-scrollspeed-slider-container-scroll-speed = 平移速度:
+label-zoomspeed-slider-container-zoom-speed = 缩放速度:
+label-ui-scrollspeed-slider-container-scroll-speed = 界面滚动速度:
 
 ## settings.yaml
-button-settings-panel-reset = Reset
-button-panel-gameplay = Gameplay
-button-panel-input = Input
-button-panel-display = Display
-button-panel-audio = Audio
-button-panel-hotkeys = Hotkeys
-button-panel-advanced = Advanced
+button-settings-panel-reset = 重置
+button-panel-gameplay = 游戏性
+button-panel-input = 操作
+button-panel-display = 显示
+button-panel-audio = 音频
+button-panel-hotkeys = 快捷键
+button-panel-advanced = 高级
 
 ## tooltips.yaml
-label-latency-tooltip-prefix = Latency:
-label-anonymous-player-tooltip-name = Anonymous Player
-label-bot-player-tooltip-name = Bot
-label-bot-managed-by-tooltip = Bot managed by { $name }
-label-game-admin = Game Admin
+label-latency-tooltip-prefix = 延迟:
+label-anonymous-player-tooltip-name = 匿名玩家
+label-bot-player-tooltip-name = 电脑玩家
+label-bot-managed-by-tooltip = 由 { $name } 操控的电脑玩家
+label-game-admin = 游戏管理员
 
 ## gamesave-loading.yaml
-label-gamesave-loading-screen-title = Loading Saved Game
-label-gamesave-loading-screen-desc = Press Escape to cancel loading and return to the main menu
+label-gamesave-loading-screen-title = 正在载入存档
+label-gamesave-loading-screen-desc = 按 Esc 取消载入并返回主菜单

@@ -1,7 +1,9 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    The Allies have infiltrated one of our nuclear reactors! They have tampered with the core so that a meltdown is imminent within 30 minutes. They must not succeed!
-    
-    Enter the base and find any remaining technicians. Guide them to the 4 coolant stations so they can activate them, then activate the main computer. The security systems have been armed so beware.
-    
-    Kill any Allies you find.
+    盟军渗透了我们的一座核反应堆！他们动了堆芯，30 分钟内就会发生熔毁。绝不能让他们得逞！
+
+    进入基地，找到任何幸存的技术人员。带他们到 4 座冷却站启动冷却，然后启动主计算机。安保系统已激活，务必小心。
+
+    遇到盟军，格杀勿论。

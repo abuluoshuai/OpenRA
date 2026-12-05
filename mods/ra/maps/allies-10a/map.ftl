@@ -1,2 +1,5 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
-briefing = Kosygin has indicated that this is the site of Stalin's main atomic weapons plant. Use extreme care in approaching the Soviet base -- we don't know if any atomic bombs are armed. Take the facility offline and destroy any atomic weapons that exist.
+briefing = 
+    柯西金指出这里就是斯大林主要核武器工厂的所在地。接近苏联基地时务必极其小心——我们不知道是否有核弹处于待爆状态。让该设施失效，并摧毁所有存在的核武器。

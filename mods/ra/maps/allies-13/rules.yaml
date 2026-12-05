@@ -17,7 +17,7 @@ World:
 		Default: normal
 	TimeLimitManager:
 		CountdownLabel: MISSION_TEXT
-		CountdownText: Sarin gas released in {0}
+		CountdownText: 沙林毒气将在 {0} 后释放
 	StartGameNotification:
 		Notification: MissionTimerInitialised
 

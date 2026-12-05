@@ -1,6 +1,8 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing =
-    The arrival of the Imperial forces has thrown our troops into disarray. Our base of operations has been divided. Only two Atreides enclaves have survived the confusion of the initial assault. Rally our troops, regroup and engage the combined Harkonnen and Imperial forces. Our last chance for victory rests with you. Long live the fighters!
-
-    Objective: Eliminate everyone! Good luck.
+    帝国军队的到来使我军陷入混乱，我们的作战基地被分割。初次突袭的混乱中，只有两处阿特雷德斯飞地幸存下来。集结我们的部队，重整旗鼓，与哈克南和帝国的联军交战。我们最后的胜利希望全在你身上。战士万岁！
+    
+    目标：消灭所有人！祝你好运。
 

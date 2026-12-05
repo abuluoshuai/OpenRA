@@ -1,7 +1,9 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    Dr. Mobius is setting up a Hospital to treat civilians in the region who are falling ill from Tiberium exposure.
-    
-    Protect Mobius and the civilians.
-    
-    Eliminate Nod presence in the area.
+    莫比乌斯博士正在筹建一所医院，救治当地因接触泰伯利亚而生病的平民。
+
+    保护莫比乌斯与平民。
+
+    消灭该区域的 Nod 势力。

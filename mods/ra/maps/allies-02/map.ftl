@@ -1,17 +1,19 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 dropdown-difficulty =
-    .label = Difficulty
-    .description = The difficulty of the mission
+    .label = 难度
+    .description = 任务难度
 
 options-difficulty =
-    .easy = Easy
-    .normal = Normal
-    .hard = Hard
-    .tough = Real tough guy
+    .easy = 简单
+    .normal = 普通
+    .hard = 困难
+    .tough = 真硬汉
 
 ## rules.yaml
 briefing = 
-    A critical supply convoy is due through this area in 10 minutes, but Soviet forces have blocked the road in several places.
-    
-    Unless you can clear them out, those supplies will never make it to the front.
-    
-    The convoy will come from the northwest, and time is short, so work quickly.
+    一支关键补给车队将在 10 分钟后经过此区域，但苏联部队已在多处封锁了道路。
+
+    除非你把它们清掉，否则这批补给永远到不了前线。
+
+    车队将从西北方向开来，时间紧迫，动作要快。

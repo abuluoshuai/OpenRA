@@ -1,7 +1,9 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    A small border town has been voicing support for the Allied cause. These people are no longer Soviets, but enemies to our great empire. As enemies, they must be destroyed.
-    
-    Take Stalin's elite shock troopers and demonstrate the iron might of the Soviet army. No doubt, the rabble will seek help from the meagre Allied prescence in the area.
-    
-    Whatever pathetic support they can muster, it will not be enough. Crush them -- let nothing stand in your way.
+    一座边境小镇一直在公开支持盟军的事业。这些人不再是苏联人，而是我们伟大帝国的敌人。既然是敌人，就必须消灭。
+
+    带上斯大林的精英电击兵，展示苏联军队的铁血威力。毫无疑问，这群乌合之众会向该区域微不足道的盟军求援。
+
+    无论他们能凑出多么可悲的支援，都不够用。碾碎他们——不要让任何东西挡住你的路。

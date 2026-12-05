@@ -1,4 +1,4 @@
-tuc-steam: C&C The Ultimate Collection (Steam version, English)
+tuc-steam: C&C 终极合集（Steam 版，英文）
 	Type: Steam
 		AppId: 2229830
 	IDFiles:
@@ -167,7 +167,7 @@ tuc-steam: C&C The Ultimate Collection (Steam version, English)
 					^SupportDir|Content/cnc/movies/akira.vqa: akira.vqa
 					^SupportDir|Content/cnc/movies/airstrk.vqa: airstrk.vqa
 
-cncr-steam: C&C Remastered Collection (Steam version, English)
+cncr-steam: C&C 重制合集（Steam 版，英文）
 	Type: Steam
 		AppId: 1213210
 	IDFiles:
@@ -203,7 +203,7 @@ cncr-steam: C&C Remastered Collection (Steam version, English)
 		# The Remastered Collection doesn't include trailer.vqa.
 		ContentPackage@movies-gdi:
 			Name: movies-gdi
-			TooltipText: The Remastered Collection doesn't include trailer.vqa.
+			TooltipText: 重制合集不包含 trailer.vqa。
 			Actions:
 				ExtractMix: Data/CNCDATA/TIBERIAN_DAWN/CD1/MOVIES.MIX
 					^SupportDir|Content/cnc/movies/visor.vqa: visor.vqa
@@ -274,7 +274,7 @@ cncr-steam: C&C Remastered Collection (Steam version, English)
 		# The Remastered Collection doesn't include trailer.vqa.
 		ContentPackage@movies-nod:
 			Name: movies-nod
-			TooltipText: The Remastered Collection doesn't include trailer.vqa.
+			TooltipText: 重制合集不包含 trailer.vqa。
 			Actions:
 				ExtractMix: Data/CNCDATA/TIBERIAN_DAWN/CD2/MOVIES.MIX
 					^SupportDir|Content/cnc/movies/visor.vqa: visor.vqa

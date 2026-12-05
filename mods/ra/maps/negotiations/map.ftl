@@ -1,5 +1,7 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    A Soviet force has holed up in a small town, threatening to kill a hostage every few minutes until their demands are met. We do not negotiate with terrorists -- explain this to them.
-    
-    Locate the hostages, free as many of them as you can, and get them safely to a nearby abandoned church. Once done, return to your drop-off point, signal for reinforcements, and finish off the Soviet forces.
+    一支苏联部队盘踞在一座小镇里，威胁每隔几分钟就杀害一名人质，直到他们的要求得到满足。我们不与恐怖分子谈判——去把这层意思讲清楚。
+
+    找到人质，尽可能多救出他们，并把他们安全送到附近一座废弃的教堂。完成后，返回你的空投点，发出增援信号，然后彻底解决苏联部队。

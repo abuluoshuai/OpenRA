@@ -1,10 +1,12 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
-actor-ats-name = Advanced Tactical Submarine
+actor-ats-name = 高级战术潜艇
 
 ## rules.yaml
 briefing = 
-    Information on our new Advanced Tactical Submarine was leaked to the Allies and they have invaded our territory, determined to stop us. You must destroy them.
-    
-    Regain control of our bases as they are revealed by the signal flares. Do not let any Allied attacks stop you.
-    
-    We have received word that a detachment of cruisers is on its way here. Once you recover the sub pen, use the new ATS to prevent the cruisers from destroying our operation.
+    关于我们新型高级战术潜艇的情报泄露给了盟军，他们已侵入我们的领土，决心阻止我们。你必须摧毁他们。
+
+    随着信号弹逐一揭示位置，夺回我们各基地的控制权。不要让盟军的任何攻击阻碍你。
+
+    我们得到消息，一支巡洋舰分队正驶向这里。夺回潜艇船坞后，用新的高级战术潜艇阻止巡洋舰摧毁我们的行动。

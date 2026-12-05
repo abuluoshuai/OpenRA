@@ -1,2 +1,5 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
-briefing = Intelligence indicates that a large portion of the Allied Naval Fleet will stop for refueling at a base in this area. Destroy the fleet and the base. Beware the long range of their cruisers.
+briefing = 
+    情报显示，盟军海军舰队的大部分将在此区域的某处基地停靠加油。摧毁该舰队与基地。当心他们巡洋舰的超远射程。

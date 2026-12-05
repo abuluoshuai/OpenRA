@@ -79,7 +79,7 @@ MissionTriggers = function()
 
 	Trigger.OnTimerExpired(function()
 		DateTime.TimeLimit = 0
-		Trigger.AfterDelay(1, function() UserInterface.SetMissionText("We're too late!", USSR.Color) end)
+		Trigger.AfterDelay(1, function() UserInterface.SetMissionText("我们来得太晚了！", USSR.Color) end)
 		USSR.MarkCompletedObjective(StopAllies)
 	end)
 end

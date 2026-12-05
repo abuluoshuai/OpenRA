@@ -1,5 +1,7 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    A spy who compromised the security of a northern sarin gas site has been traced back to Lund, Sweden, by Nadia's intelligence groups.
-    
-    He has been marked for death and a squad of Soviet troops has been dispatched to to hunt him down.
+    一名曾破坏北方沙林毒气基地安保的间谍，被纳迪亚的情报组追踪到瑞典隆德。
+
+    他已被列为处决目标，一队苏联部队已派出追杀他。

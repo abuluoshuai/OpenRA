@@ -18,7 +18,7 @@ World:
 	TimeLimitManager:
 		SkipTimerExpiredNotification: true
 		CountdownLabel: MISSION_TEXT
-		CountdownText: Missiles reach their targets in {0}
+		CountdownText: 导弹将在 {0} 后抵达目标
 
 Player:
 	PlayerResources:

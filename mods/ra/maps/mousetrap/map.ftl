@@ -1,7 +1,9 @@
+## OpenRA 简体中文汉化补丁 (SPDX-License-Identifier: GPL-3.0-or-later)
+## 中文译文:OpenRA_Simplified_Chinese 项目贡献;原始英文文案版权归 OpenRA 项目 (GPL-3.0) 所有。
 ## rules.yaml
 briefing = 
-    A longtime thorn in our side, the Greek commander Stavros, has finally been cornered. He has taken refuge in an underground bunker full of his Chronosphere technology. Prove to him that no Allied tricks can stop the wrath of the Soviet Union. Track him down, and eliminate him.
-    
-    Return with results -- we do not want to hear of his escape... only the creative manner of his demise.
-    
-    We have provided you with engineers that, given the opportunity, can use Chronosphere technology. Do not squander them.
+    长期给我们添麻烦的希腊指挥官斯塔夫罗斯终于走投无路了。他躲进了一座装满他超时空科技的地下掩体。向他证明，任何盟军的伎俩都挡不住苏联的怒火。找到他，除掉他。
+
+    带着结果回来——我们不想听到他逃走的消息……只想听到他死于何种富有创意的方式。
+
+    我们给你配了工程师，只要有机会，他们就能使用超时空科技。别浪费他们。
